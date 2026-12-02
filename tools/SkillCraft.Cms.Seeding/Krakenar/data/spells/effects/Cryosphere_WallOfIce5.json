@@ -1,0 +1,32 @@
+﻿{
+  "Id": "2c3a4c98-98b9-4d26-afad-5ac9f1c99dce",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Cryosphere_WallOfIce5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"700c0e53-73da-45fa-ab62-d771938b5135\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Cryosphere_WallOfIce5",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Un morceau de quartz.",
+        "HtmlContent": "Le personnage crée un mur de glace sur une surface solide dans la portée. Il peut le former en un dôme hémisphérique ou en une sphère d’un rayon d’au plus 3 mètres, ou façonner une surface plane composée de dix panneaux de 3 mètres sur 3 mètres. Chaque panneau doit être contigu à un autre panneau. Sous quelque forme que ce soit, le mur a 30 centimètres d’épaisseur et dure pendant la durée.\n\nSi le mur traverse l’[espace](/regles/aventure/mouvement/espace-occupe) d’une créature lorsqu’il apparaît, la créature dans sa zone est repoussée d’un côté du mur et doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). En cas d’échec, la créature reçoit [5d12](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types), ou la moitié des points de dégâts en cas de réussite.\n\nLe mur est un objet qui peut être endommagé et ainsi percé. Il est doté d’une [Défense](/regles/aventure/interaction-sociale) de 15, de 30 points de [Résistance](/regles/aventure/interaction-sociale) par section de 3 mètres, et il est [vulnérable](/regles/combat/degats/efficacite) aux [dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types). Réduire une section de mur de 3 mètres à 0 point de Résistance la détruit et laisse derrière elle une nappe d’air glacial dans l’espace qu’occupait le mur. Une créature qui traverse la nappe d’air glacial pour la première fois pendant un [tour](/regles/combat/deroulement/tour) doit effectuer un jet de sauvegarde de [Résistance](/regles/competences/resistance). La créature reçoit [2d12](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite."
+      }
+    }
+  }
+}

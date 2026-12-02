@@ -1,0 +1,31 @@
+﻿{
+  "Id": "6f097b19-3c82-4a5b-89ca-6f3e885e866b",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDesFlammes_InvestitureOfFlame",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"8b8edee9-eae0-4511-9ee0-dfa01639234e\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDesFlammes_InvestitureOfFlame",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Des flammes courent sur le corps du personnage, dégageant de la [clarté](/regles/aventure/environnement/vision) dans un rayon de 9 mètres et de la [pénombre](/regles/aventure/environnement/vision) dans un rayon de 9 mètres additionnels pendant la durée. Les flammes ne lui nuisent pas. Jusqu’à la fin du pouvoir, il acquiert les bienfaits suivants :\n\n- Il est immunisé aux [dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) et [résistant](/regles/combat/degats/efficacite) aux dégâts de [froid](/regles/combat/degats/types).\n- Toute créature qui se déplace à 1,5 mètres ou moins de sa position pour la première fois pendant un [tour](/regles/combat/deroulement/tour) ou qui y termine son tour reçoit [1d12](/regles/combat/degats/jet) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types).\n- Une fois par [tour](/regles/combat/deroulement/tour), il peut utiliser une [action](/regles/combat/deroulement/tour) afin de créer une ligne de feu de 4,5 mètres de long et de 1,5 mètres de large s’étendant depuis lui dans une direction de son choix. Chaque créature dans la ligne doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Une créature reçoit [5d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite."
+      }
+    }
+  }
+}

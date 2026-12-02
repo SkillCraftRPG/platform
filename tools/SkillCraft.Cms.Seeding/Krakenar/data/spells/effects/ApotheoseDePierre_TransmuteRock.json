@@ -1,0 +1,29 @@
+﻿{
+  "Id": "f6ed7036-9b54-49a6-b3e6-3c43477fad48",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDePierre_TransmuteRock",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"5b567173-3110-41c2-8ba2-a9f6b0935e3a\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDePierre_TransmuteRock",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "De l’argile et de l’eau.",
+        "HtmlContent": "Le personnage désigne une zone de pierre ou de boue qu’il peut [voir](/regles/aventure/environnement/vision), qui tient dans un cube de 12 mètres d’arête et qui se trouve dans la portée, puis choisit l’un des effets suivants.\n\n<h3 class=\"h5\">Transmuter la pierre en boue</h3>\n\nLa pierre non magique de toute sorte dans la zone devient un volume égal de boue épaisse et fluide qui demeure pendant la durée du pouvoir.\n\nS’il canalise le pouvoir sur une zone de sol, celle-ci devient assez boueuse pour que les créatures s’y enfoncent. Une créature doit dépenser 4 [points de mouvement](/regles/aventure/mouvement/vitesse) pour chaque 1,5 mètre qu’elle parcourt à travers la zone, et toute créature au sol lorsque le personnage canalise le pouvoir doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Athlétisme](/regles/competences/athletisme). Une créature doit également effectuer ce jet la première fois qu’elle entre dans la zone lors d’un [tour](/regles/combat/deroulement/tour) ou qu’elle y termine son tour. En cas d’échec, la créature s’enfonce dans la boue et est [restreinte](/regles/combat/conditions/restreint), bien qu’elle puisse utiliser une [action](/regles/combat/deroulement/tour) afin de mettre fin à la condition restreinte sur elle-même en s’arrachant à la boue.\n\nS’il canalise le pouvoir sur un plafond, la boue tombe. Toute créature sous la boue lorsqu’elle tombe doit effectuer un jet de sauvegarde d’[Acrobaties](/regles/competences/acrobaties). Une créature reçoit [6d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite.\n\n<h3 class=\"h5\">Transmuter la boue en pierre</h3>\n\nLa boue ou les sables mouvants non magiques de la zone, d’au plus 3 mètres de profondeur, se transforment en pierre tendre pendant la durée du pouvoir. Toute créature dans la boue lorsqu’elle se transforme doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). En cas d’échec, la créature devient [restreinte](/regles/combat/conditions/restreint) par la pierre. La créature restreinte peut tenter de [se libérer](/regles/combat/activites/echapper) en réussissant un [test](/regles/competences/tests) d’[Athlétisme](/regles/competences/athletisme) de [difficulté élevée](/regles/competences/tests/difficulte) ou en infligeant 25 [points de dégâts](/regles/combat/degats) à la pierre autour d’elle. En cas de réussite, la créature est repoussée en sécurité à la surface vers un [espace inoccupé](/regles/aventure/mouvement/espace-occupe)."
+      }
+    }
+  }
+}

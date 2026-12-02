@@ -1,0 +1,31 @@
+﻿{
+  "Id": "3f0c34ca-139d-43b7-82a1-a569044c0c90",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Phantasme_PhantasmalKiller",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"7f04532e-b4ab-48e2-9d67-0cb8d377ad2f\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Phantasme_PhantasmalKiller",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage puise dans les cauchemars d’une créature qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée et crée une manifestation illusoire de ses peurs les plus profondes, visible seulement pour cette créature. La cible doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Discipline](/regles/competences/discipline). En cas d’échec, la cible devient [apeurée](/regles/combat/conditions/apeure) pendant la durée. À la fin de chacun des [tours](/regles/combat/deroulement/tour) de la cible avant que le pouvoir ne prenne fin, celle-ci doit réussir un jet de sauvegarde de Discipline ou recevoir [1d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [psychiques](/regles/combat/degats/types). En cas de réussite, le pouvoir prend fin."
+      }
+    }
+  }
+}

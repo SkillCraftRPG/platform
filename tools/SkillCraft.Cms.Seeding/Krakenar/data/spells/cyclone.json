@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "cyclone",
-        "MetaDescription": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Cyclone, un pouvoir qui maîtrise les courants aériens, déchaîne des éclairs en chaîne et invoque une tornade capable d'emporter les ennemis.",
+        "HtmlContent": "Cyclone permet de modeler les courants aériens pour faciliter les sauts, freiner les projectiles ou entraver le vol. Le personnage peut frapper des cibles avec des éclairs en chaîne, puis invoquer un tourbillon qui blesse et emporte ses ennemis.",
+        "Summary": "Contrôle les vents, lance des éclairs en chaîne et invoque un tourbillon."
       }
     }
   }

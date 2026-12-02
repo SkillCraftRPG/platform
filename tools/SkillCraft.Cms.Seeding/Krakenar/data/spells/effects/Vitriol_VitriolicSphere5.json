@@ -1,0 +1,31 @@
+﻿{
+  "Id": "edea9b19-debe-405d-aa04-25b2689a27fd",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Vitriol_VitriolicSphere5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"b75d2f2d-35c6-46d3-8a88-cd11e86d91ec\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Vitriol_VitriolicSphere5",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une goutte de bile de limace.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent, mais les [points de dégâts](/regles/combat/degats) d’[acide](/regles/combat/degats/types) infligés augmentent à [13d4](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) immédiatement et [7d4](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) à la fin de son prochain [tour](/regles/combat/deroulement/tour).."
+      }
+    }
+  }
+}

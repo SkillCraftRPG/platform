@@ -1,0 +1,30 @@
+﻿{
+  "Id": "7c46ecf0-4d53-4aac-894b-0cfccb8b9270",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SoulevementTellurique_BonesOfTheEarth6",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"4da0f8ad-b71d-4316-968e-4dc7c1ba982f\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SoulevementTellurique_BonesOfTheEarth6",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage fait surgir jusqu’à six piliers de pierre depuis des emplacements au sol qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. Chaque pilier est un cylindre d’un diamètre de 1,5 mètres et d’une hauteur d’au plus 9 mètres. Le sol où apparaît un pilier doit être assez large pour son diamètre, et il peut cibler le sol sous une créature si celle-ci est de [taille](/regles/especes/taille) moyenne ou inférieure. Chaque pilier a une [Défense](/regles/aventure/interaction-objets) de 5 et 30 points de [Résistance](/regles/aventure/interaction-objets). Lorsqu’il est réduit à 0 point de Résistance, un pilier s’effondre en gravats, qui créent une zone de [terrain difficile](/regles/aventure/mouvement/terrain-difficile) d’un rayon de 3 mètres. Les gravats demeurent jusqu’à ce qu’ils soient dégagés.\n\nSi un pilier est créé sous une créature, celle-ci doit réussir un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties) ou être soulevée par le pilier. Une créature peut choisir d’échouer ce jet de sauvegarde. Si un pilier est empêché d’atteindre sa pleine hauteur à cause d’un plafond ou d’un autre obstacle, une créature sur le pilier reçoit [6d6](/regles/combat/degats/jet) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) et est [restreinte](/regles/combat/conditions/restreint), coincée entre le pilier et l’obstacle. Si la créature restreinte réussit à [s’échapper](/regles/combat/activites/echapper), elle n’est plus restreinte et doit soit quitter le pilier, soit en [tomber](/regles/aventure/environnement/chute)."
+      }
+    }
+  }
+}

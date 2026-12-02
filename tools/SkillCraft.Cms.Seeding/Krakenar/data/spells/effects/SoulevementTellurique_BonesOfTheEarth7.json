@@ -1,0 +1,30 @@
+﻿{
+  "Id": "76741875-c7f8-4d8b-a051-295d3134db09",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SoulevementTellurique_BonesOfTheEarth7",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"4da0f8ad-b71d-4316-968e-4dc7c1ba982f\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SoulevementTellurique_BonesOfTheEarth7",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent, mais il fait surgir jusqu’à huit piliers de pierre."
+      }
+    }
+  }
+}

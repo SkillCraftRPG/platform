@@ -1,0 +1,31 @@
+﻿{
+  "Id": "3572789f-4350-4705-bdfc-755f3ddb19d3",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Masque_IllusoryScript",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"766913c2-2b6e-432d-ab25-a4001e45cc88\"]",
+      "Level": "0",
+      "CastingTime": "[\"1m\"]",
+      "IsRitual": "true",
+      "Duration": "10",
+      "DurationUnit": "[\"Day\"]",
+      "Range": "1",
+      "IsSomatic": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Masque_IllusoryScript",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une encre à base de plomb d’une valeur d’au moins 10 deniers.",
+        "HtmlContent": "Le personnage écrit sur un [parchemin](/regles/equipement/general), une [feuille de papier](/regles/equipement/general) ou un autre support d’écriture approprié, et l’imprègne d’une puissante illusion qui dure pendant la durée. Pour lui et pour toute créature qu’il désigne lorsqu’il canalise le pouvoir, l’écriture paraît normale, tracée de sa main, et transmet le sens qu’il a voulu donner au texte. Pour tous les autres, elle semble rédigée dans une écriture inconnue ou magique, et demeure inintelligible. Il peut aussi, à la place, faire apparaître un message entièrement différent, tracé d’une autre main et dans une autre langue, pourvu qu’il connaisse cette langue. Si le pouvoir est [dissipé](/regles/magie/pouvoirs/protection-contre-la-magie), le texte d’origine et l’illusion disparaissent tous deux. Une créature dotée de la [vision absolue](/regles/aventure/environnement/vision) peut lire le message caché."
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+﻿{
+  "Id": "9e005bdf-16b8-48fb-b341-b028e5a2b495",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Orage_ThunderStep4",
+    "DisplayName": "Pas tonitruant",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"08c500b5-330f-4021-8167-29a4324e5c58\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "18",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Orage_ThunderStep4",
+      "DisplayName": "Pas tonitruant",
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent (_Pas tonitruant_), mais les [points de dégâts](/regles/combat/degats) de [tonnerre](/regles/combat/degats/types) infligés augmentent à [4d10](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance)."
+      }
+    }
+  }
+}

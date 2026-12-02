@@ -1,0 +1,31 @@
+﻿{
+  "Id": "eba2ba53-c6bf-4c3a-9c40-4177305a505d",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Orage_StormSphere4",
+    "DisplayName": "Sphère d’orage",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"08c500b5-330f-4021-8167-29a4324e5c58\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Orage_StormSphere4",
+      "DisplayName": "Sphère d’orage",
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Une sphère d’air tourbillonnant de 6 mètres de rayon apparaît, centrée sur un point que le personnage choisit dans la portée. La sphère demeure pendant la durée du pouvoir. Chaque créature qui se trouve dans la sphère lorsqu’elle apparaît, ou qui y termine son [tour](/regles/combat/deroulement/tour), doit réussir un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Athlétisme](/regles/competences/athletisme) ou recevoir [2d6](/regles/combat/degats/jet) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types). L’espace de la sphère est du [terrain difficile](/regles/aventure/mouvement/terrain-difficile). Les tests de [Perception](/regles/competences/perception) effectués pour entendre sont affligés du [désavantage](/regles/competences/tests/avantage-desavantage) dans un rayon de 9 mètres de la sphère.\n\nJusqu’à la fin du pouvoir, le personnage peut utiliser une [action](/regles/combat/deroulement/tour) une fois par tour afin de faire jaillir un éclair du centre de la sphère vers une créature de son choix située à 18 mètres ou moins de ce centre. Si l’[attaque](/regles/magie/effets/attaque) réussit, la cible reçoit [2d6](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [foudre](/regles/combat/degats/types). Le [test](/regles/competences/tests) se voit conférer l’[avantage](/regles/competences/tests/avantage-desavantage) si la cible se trouve à l’intérieur de la sphère."
+      }
+    }
+  }
+}

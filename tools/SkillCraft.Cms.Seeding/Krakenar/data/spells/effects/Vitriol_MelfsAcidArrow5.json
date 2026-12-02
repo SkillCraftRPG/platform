@@ -1,0 +1,32 @@
+﻿{
+  "Id": "bc05efce-d921-46da-8980-f0f55b7727f6",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Vitriol_MelfsAcidArrow5",
+    "DisplayName": "Flèche d’acide",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"b75d2f2d-35c6-46d3-8a88-cd11e86d91ec\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "18",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Vitriol_MelfsAcidArrow5",
+      "DisplayName": "Flèche d’acide",
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Un estomac de vipère.",
+        "Material": "De la poudre de feuille de rhubarbe.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau 3, mais les [points de dégâts](/regles/combat/degats) d’[acide](/regles/combat/degats/types) infligés augmentent à [3d10](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) immédiatement et [2d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) à la fin de son prochain [tour](/regles/combat/deroulement/tour)."
+      }
+    }
+  }
+}

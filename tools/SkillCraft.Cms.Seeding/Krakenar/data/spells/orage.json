@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "orage",
-        "MetaDescription": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Orage, un pouvoir qui appelle la foudre, permet de se téléporter dans un grondement de tonnerre et crée une sphère de vents et d’éclairs.",
+        "Summary": "Invoque la foudre, se téléporte dans le tonnerre et crée une sphère d’orage.",
+        "HtmlContent": "Orage permet de faire tomber la foudre depuis un nuage, puis de se téléporter dans un fracas de tonnerre. Le personnage peut aussi invoquer une sphère de vents tourbillonnants qui ralentit les ennemis et projette des éclairs sur ses cibles en combat."
       }
     }
   }

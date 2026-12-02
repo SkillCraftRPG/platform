@@ -1,0 +1,32 @@
+﻿{
+  "Id": "cab85808-251a-49ac-b75d-fbf8e6be8d10",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDePierre_FleshToStone",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"5b567173-3110-41c2-8ba2-a9f6b0935e3a\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "12",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDePierre_FleshToStone",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une pincée de chaux, d’eau et de terre.",
+        "HtmlContent": "Le personnage tente de transformer en pierre une créature qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. Si le corps de la cible est fait de chair, la créature doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Résistance](/regles/competences/resistance). En cas d’échec, elle est [restreinte](/regles/combat/conditions/restreint) alors que sa chair commence à durcir, et elle cumule son premier échec. En cas de réussite, la créature n’est pas affectée.\n\nUne créature restreinte par ce pouvoir doit effectuer un nouveau jet de sauvegarde de Résistance à la fin de chacun de ses [tours](/regles/combat/deroulement/tour). Si elle réussit trois fois contre ce pouvoir, celui-ci prend fin. Si elle échoue trois fois (incluant le jet de sauvegarde initial), elle est transformée en pierre et soumise à la condition [pétrifié](/regles/combat/conditions/petrifie) pendant la durée. Les réussites et les échecs n’ont pas à être consécutifs ; on les compte séparément jusqu’à ce que la cible en accumule trois d’un même type.\n\nSi la créature est physiquement brisée pendant qu’elle est pétrifiée, elle présente des déformations similaires si elle reprend son état d’origine. Si le personnage maintient sa concentration sur ce pouvoir pendant toute la durée possible, la créature est transformée en pierre jusqu’à ce que l’effet soit retiré."
+      }
+    }
+  }
+}

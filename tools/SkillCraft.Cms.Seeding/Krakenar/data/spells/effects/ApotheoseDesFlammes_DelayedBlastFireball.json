@@ -1,0 +1,32 @@
+﻿{
+  "Id": "51c79e59-7ef1-4fac-a732-442c55efebe4",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDesFlammes_DelayedBlastFireball",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"8b8edee9-eae0-4511-9ee0-dfa01639234e\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDesFlammes_DelayedBlastFireball",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une minuscule boule de guano de chauve-souris et de soufre.",
+        "HtmlContent": "Un trait de lumière jaune jaillit du doigt tendu du personnage, puis se condense pour demeurer en un point choisi dans la portée sous la forme d’une perle lumineuse pendant la durée. Lorsque le pouvoir prend fin, soit parce que la concentration du personnage est rompue, soit parce qu’il décide d’y mettre fin, la perle s’épanouit dans un grondement sourd en une explosion de flammes qui se propage autour des coins. Chaque créature dans une sphère de 6 mètres de rayon centrée sur ce point doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Une créature reçoit un nombre de [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) égal au total des dégâts accumulés en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Les dégâts de base du pouvoir sont de [15d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance). Si, à la fin du [tour](/regles/combat/deroulement/tour) du personnage, la perle n’a pas encore détoné, les dégâts augmentent de 1d6.\n\nSi la perle lumineuse est touchée avant l’expiration de l’intervalle, la créature qui la touche doit effectuer un jet de sauvegarde d’Acrobaties. En cas d’échec, le pouvoir prend fin immédiatement, provoquant l’éruption de la perle en flammes. En cas de réussite, la créature peut lancer la perle jusqu’à 12 mètres. Lorsqu’elle frappe une créature ou un objet solide, le pouvoir prend fin et la perle explose.\n\nLe feu endommage les objets de la zone et enflamme les objets inflammables qui ne sont ni portés ni tenus."
+      }
+    }
+  }
+}

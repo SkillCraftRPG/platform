@@ -1,0 +1,31 @@
+﻿{
+  "Id": "1f33cf0f-52d1-418d-9693-ede7bdbcfae0",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Orage_CallLightning3",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"08c500b5-330f-4021-8167-29a4324e5c58\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Orage_CallLightning3",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Un nuage d’orage apparaît sous la forme d’un cylindre de 3 mètres de haut et de 18 mètres de rayon, centré sur un point que le personnage peut [voir](/regles/aventure/environnement/vision) dans la portée, directement au-dessus de lui. Le pouvoir échoue s’il ne peut voir un point dans les airs où le nuage pourrait apparaître, par exemple, s’il se trouve dans une pièce qui ne peut contenir le nuage.\n\nLorsqu’il canalise le pouvoir, il choisit un point qu’il peut voir sous le nuage. Un éclair s’abat depuis le nuage jusqu’à ce point. Chaque créature située à 1,5 mètres ou moins de ce point doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Une créature reçoit [3d10](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [foudre](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Une fois par [tour](/regles/combat/deroulement/tour) subséquent, il peut utiliser une [action](/regles/combat/deroulement/tour) afin d’appeler ainsi la foudre à nouveau, en visant le même point ou un autre.\n\nS’il se trouve à l’extérieur dans des conditions orageuses lorsqu’il canalise ce pouvoir, celui-ci lui confère le contrôle de l’orage existant au lieu d’en créer un nouveau. Dans ces conditions, les points de dégâts infligés augmentent à 3d12&nbsp;+&nbsp;Puissance."
+      }
+    }
+  }
+}

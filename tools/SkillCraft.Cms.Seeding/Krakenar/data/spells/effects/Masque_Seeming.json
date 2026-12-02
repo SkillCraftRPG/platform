@@ -1,0 +1,30 @@
+﻿{
+  "Id": "395f7180-2f08-4c00-89db-53576e9f1263",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Masque_Seeming",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"766913c2-2b6e-432d-ab25-a4001e45cc88\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Hour\"]",
+      "Range": "6",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Masque_Seeming",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau 1 (_Masque_), mais le personnage peut cibler jusqu’à six créatures consentantes qu’il touche, et il peut s’inclure dans ce nombre."
+      }
+    }
+  }
+}

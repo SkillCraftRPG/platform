@@ -1,0 +1,32 @@
+﻿{
+  "Id": "8825558f-5274-4080-9551-27102eea6505",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SphereIncendiaire_MelfsMinuteMeteors5",
+    "DisplayName": "Météores",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"33e2e6aa-f58c-4adf-aa1a-392415f90dd0\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SphereIncendiaire_MelfsMinuteMeteors5",
+      "DisplayName": "Météores",
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Du salpêtre, du soufre et du goudron de pin façonnés en une perle.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau 3 (_Météores_), mais il crée dix minuscules météores dans son espace plutôt que six."
+      }
+    }
+  }
+}

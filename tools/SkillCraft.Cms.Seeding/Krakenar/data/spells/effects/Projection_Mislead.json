@@ -1,0 +1,30 @@
+﻿{
+  "Id": "304bdd66-4dfc-405d-aa2b-95133e00ac0a",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Projection_Mislead",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"514bc2c5-bb90-4a3b-a896-45ff2ae21bca\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Hour\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Projection_Mislead",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage devient [invisible](/regles/combat/conditions/invisible) au moment où un double illusoire de lui-même apparaît à l’endroit où il se tient. Le double persiste pendant la durée, mais l’invisibilité prend fin s’il effectue une [attaque](/regles/combat/attaque) ou canalise un pouvoir. Il peut utiliser une [action](/regles/combat/deroulement/tour) pendant un [tour](/regles/combat/deroulement/tour) subséquent afin de [déplacer](/regles/combat/activites/deplacement) le double illusoire d’au plus le double de sa [vitesse](/regles/aventure/mouvement/vitesse), et lui faire faire des gestes, parler et se comporter comme il le souhaite. Il peut [voir](/regles/aventure/environnement/vision) par les yeux du double et entendre par ses oreilles comme s’il se trouvait à l’emplacement de celui-ci. Une fois par tour, par une action, il peut passer des sens du double aux siens, ou l’inverse. Tant qu’il utilise les sens du double, il est [aveuglé](/regles/combat/conditions/aveugle) et [assourdi](/regles/combat/conditions/assourdi) en ce qui concerne son propre environnement."
+      }
+    }
+  }
+}

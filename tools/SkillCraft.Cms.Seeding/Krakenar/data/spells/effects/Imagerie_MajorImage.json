@@ -1,0 +1,32 @@
+﻿{
+  "Id": "38383f8a-1009-4631-b7f9-87d3828b794f",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Imagerie_MajorImage",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"0dd1fa84-c73d-4a39-ad73-c2b9161c064c\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Imagerie_MajorImage",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un morceau de toison.",
+        "HtmlContent": "Le personnage crée l’image d’un objet, d’une créature ou de quelque autre phénomène visible, qui ne doit pas être plus grande qu’un cube de 6 mètres d’arête. L’image apparaît en un endroit qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. Elle semble entièrement réelle, y compris les sons, les odeurs et la température appropriés à ce qu’elle représente. Néanmoins, il ne peut produire assez de chaleur ou de froid pour infliger des [dégâts](/regles/combat/degats), un son assez fort pour infliger des [dégâts](/regles/combat/degats) de [tonnerre](/regles/combat/degats/types) ou pour [assourdir](/regles/combat/conditions/assourdi) une créature, ni une odeur susceptible d’écœurer une créature (comme la puanteur d’un troll).\n\nTant qu’il se trouve dans la portée de l’illusion, il peut utiliser une [action](/regles/combat/deroulement/tour) pendant un [tour](/regles/combat/deroulement/tour) subséquent afin de [déplacer](/regles/combat/activites/deplacement) l’image vers n’importe quel autre endroit dans la portée. Tandis que l’image change d’emplacement, il peut en modifier l’apparence afin que ses mouvements paraissent naturels. Par exemple, s’il crée l’image d’une créature et qu’il la déplace, il peut modifier l’image afin qu’elle semble marcher. Également, il peut amener l’illusion à produire des sons différents à différents moments, et même à tenir une conversation.\n\nUne interaction physique avec l’image révèle qu’il s’agit d’une illusion, car les choses peuvent la traverser. Une créature qui utilise une action pour examiner l’image peut déterminer qu’il s’agit d’une illusion par un [test](/regles/competences/tests) d’[Investigation](/regles/competences/investigation). Si une créature discerne l’illusion pour ce qu’elle est, elle peut voir à travers l’image, et les autres qualités sensorielles de celle-ci lui deviennent ténues."
+      }
+    }
+  }
+}

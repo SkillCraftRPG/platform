@@ -1,0 +1,32 @@
+﻿{
+  "Id": "dad91da2-b0e6-4e51-af5c-d1b76a9bbb1f",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SphereIncendiaire_FlamingSphere3",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"33e2e6aa-f58c-4adf-aa1a-392415f90dd0\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "12",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SphereIncendiaire_FlamingSphere3",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un peu de suif, une pincée de soufre et une pincée de poudre de fer.",
+        "HtmlContent": "Une sphère de feu de 1,5 mètre de diamètre apparaît dans un [espace inoccupé](/regles/aventure/mouvement/espace-occupe) choisi par le personnage, situé dans la portée, et dure pendant la durée. Toute créature qui termine son [tour](/regles/combat/deroulement/tour) à 1,5 mètres ou moins de la sphère doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Elle reçoit [3d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite.\n\nUne fois par tour, par une [action](/regles/combat/deroulement/tour), il peut déplacer la sphère d’au plus 9 mètres. S’il la précipite contre une créature, celle-ci doit effectuer le jet de sauvegarde, elle est brûlée par la sphère, et la sphère cesse de se déplacer pour ce tour. Lorsqu’il déplace la sphère, il peut la faire passer par-dessus des obstacles d’au plus 1,5 mètre de haut et lui faire franchir des fosses d’au plus 3 mètres de large. La sphère enflamme les objets inflammables qui ne sont ni portés ni tenus, et elle dégage de la [clarté](/regles/aventure/environnement/vision) dans un rayon de 6 mètres et de la [pénombre](/regles/aventure/environnement/vision) dans un rayon de 6 mètres additionnels."
+      }
+    }
+  }
+}

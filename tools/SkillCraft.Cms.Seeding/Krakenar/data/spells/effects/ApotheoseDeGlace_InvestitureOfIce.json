@@ -1,0 +1,31 @@
+﻿{
+  "Id": "6be38883-8405-4410-8fb3-84784e66e01e",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDeGlace_InvestitureOfIce",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"fce0d79d-fa9a-4266-a97e-305a76ec6a87\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDeGlace_InvestitureOfIce",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Jusqu’à la fin du pouvoir, la glace givre le corps du personnage, et celui-ci acquiert les bienfaits suivants :\n\n- Il est immunisé aux [dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) et [résistant](/regles/combat/degats/efficacite) aux dégâts de [feu](/regles/combat/degats/types).\n- Il peut [se déplacer](/regles/combat/activites/deplacement) sur le [terrain difficile](/regles/aventure/mouvement/terrain-difficile) créé par la glace ou la neige sans réduction de [vitesse](/regles/aventure/mouvement/vitesse).\n- Le sol dans un rayon de 3 mètres autour de lui est glacé et constitue du terrain difficile pour les créatures autres que lui. Ce rayon se déplace avec lui.\n- Une fois par [tour](/regles/combat/deroulement/tour), il peut utiliser une [action](/regles/combat/deroulement/tour) afin de créer un cône de vent glacial de 4,5 mètres s’étendant depuis sa main tendue dans une direction de son choix. Chaque créature dans le cône doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Résistance](/regles/competences/resistance). Une créature reçoit [4d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Une créature qui échoue ce jet de sauvegarde voit sa vitesse réduite de moitié jusqu’au début du prochain tour du personnage."
+      }
+    }
+  }
+}

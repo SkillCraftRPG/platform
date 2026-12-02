@@ -1,0 +1,32 @@
+﻿{
+  "Id": "04317f0d-8ad5-4d3b-a132-da761575fea5",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Imagerie_SilentImage",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"0dd1fa84-c73d-4a39-ad73-c2b9161c064c\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "12",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Imagerie_SilentImage",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage crée l’image d’un objet, d’une créature ou de quelque autre phénomène visible, qui ne doit pas être plus grande qu’un cube de 4,5 mètres d’arête. L’image apparaît en un endroit situé dans la portée et dure pendant la durée. Elle est purement visuelle : elle n’est accompagnée ni de son, ni d’odeur, ni d’aucun autre effet sensoriel.\n\nUne fois par [tour](/regles/combat/deroulement/tour) subséquent, il peut utiliser une [action](/regles/combat/deroulement/tour) afin de déplacer l’image vers n’importe quel endroit dans la portée. Tandis que l’image change d’emplacement, il peut en modifier l’apparence afin que ses mouvements paraissent naturels. Par exemple, s’il crée l’image d’une créature et qu’il la déplace, il peut modifier l’image afin qu’elle semble marcher.\n\nUne interaction physique avec l’image révèle qu’il s’agit d’une illusion, car les choses peuvent la traverser. Une créature qui utilise une action pour examiner l’image peut déterminer qu’il s’agit d’une illusion par un [test](/regles/competences/tests) d’[Investigation](/regles/competences/investigation). Si une créature discerne l’illusion pour ce qu’elle est, elle peut voir à travers l’image.",
+        "Material": "Un morceau de toison."
+      }
+    }
+  }
+}

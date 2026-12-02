@@ -1,0 +1,31 @@
+﻿{
+  "Id": "6ad6829b-d5fb-4008-8d49-c1b840189f00",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Vitriol_VitriolicSphere4",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"b75d2f2d-35c6-46d3-8a88-cd11e86d91ec\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Vitriol_VitriolicSphere4",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une goutte de bile de limace.",
+        "HtmlContent": "Le personnage désigne un endroit dans la portée. Une boule lumineuse d’acide émeraude, de 30 centimètres de diamètre, file jusqu’à cet endroit et y explose dans un rayon de 6 mètres. Chaque créature dans cette zone doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). En cas d’échec, une créature reçoit [10d4](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) d’[acide](/regles/combat/degats/types) et [5d4](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) d’[acide](/regles/combat/degats/types) à la fin de son prochain [tour](/regles/combat/deroulement/tour). En cas de réussite, elle ne reçoit que la moitié des points de dégâts initiaux et aucun point de dégâts à la fin de son prochain tour."
+      }
+    }
+  }
+}

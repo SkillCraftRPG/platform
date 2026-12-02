@@ -1,0 +1,31 @@
+﻿{
+  "Id": "d9a85c82-992e-4a79-9c1b-72d42e3b571c",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Orage_StormSphere5",
+    "DisplayName": "Sphère d’orage",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"08c500b5-330f-4021-8167-29a4324e5c58\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "30",
+      "IsVerbal": "true",
+      "IsSomatic": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Orage_StormSphere5",
+      "DisplayName": "Sphère d’orage",
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent (_Sphère d’orage_), mais les [points de dégâts](/regles/combat/degats) infligés lorsque la sphère apparaît ou lorsque le personnage fait jaillir un éclair augmentent d’un [dé de dégâts](/regles/combat/degats/jet)."
+      }
+    }
+  }
+}

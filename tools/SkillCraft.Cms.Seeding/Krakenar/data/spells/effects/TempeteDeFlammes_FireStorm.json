@@ -1,0 +1,31 @@
+﻿{
+  "Id": "cb3867d6-0946-4657-b427-d90d712a2ae9",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "TempeteDeFlammes_FireStorm",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"8ca5ab92-d3b7-459b-a533-84844c04aa75\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "TempeteDeFlammes_FireStorm",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une pincée de soufre.",
+        "HtmlContent": "Une tempête faite de nappes de flammes rugissantes apparaît à l’emplacement que le personnage choisit dans la portée. La zone de la tempête est composée d’au plus dix cubes de 3 mètres d’arête, qu’il peut disposer comme il le souhaite. Chaque cube doit avoir au moins une face adjacente à la face d’un autre cube. Chaque créature dans la zone doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Elle reçoit [8d10](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Les flammes endommagent les objets dans la zone et enflamme les objets inflammables qui ne sont ni portés ni tenus."
+      }
+    }
+  }
+}

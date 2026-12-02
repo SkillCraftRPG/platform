@@ -1,0 +1,32 @@
+﻿{
+  "Id": "404e7540-c03a-4261-8fc6-537e45acbbe2",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Projection_ProjectImage",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"514bc2c5-bb90-4a3b-a896-45ff2ae21bca\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Day\"]",
+      "IsConcentration": "true",
+      "IsSomatic": "true",
+      "IsVerbal": "true",
+      "Range": "0"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Projection_ProjectImage",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Une petite réplique du personnage, faite de matériaux d’une valeur d’au moins 5 deniers.",
+        "HtmlContent": "Le personnage crée une copie illusoire de lui-même qui dure pendant la durée. La copie peut apparaître en n’importe quel endroit qu’il a déjà [vu](/regles/aventure/environnement/vision) situé à 1000&nbsp;kilomètres ou moins de sa position, quels que soient les obstacles qui s’interposent. L’illusion a son apparence et sa voix, mais elle est intangible. Si elle reçoit des [dégâts](/regles/combat/degats), elle disparaît et le pouvoir prend fin. Une fois par [tour](/regles/combat/deroulement/tour) subséquent, il peut utiliser une [action](/regles/combat/deroulement/tour) afin de [déplacer](/regles/combat/activites/deplacement) cette illusion d’au plus le double de sa [vitesse](/regles/aventure/mouvement/vitesse), et lui faire faire des gestes, parler et se comporter comme il le souhaite. Elle imite parfaitement ses manières. Il peut [voir](/regles/aventure/environnement/vision) par les yeux de l’illusion et entendre par ses oreilles comme s’il se trouvait dans l’espace de celle-ci. Une fois par tour, par une action, il peut passer des sens de l’illusion aux siens, ou l’inverse. Tant qu’il utilise les sens de l’illusion, il est [aveuglé](/regles/combat/conditions/aveugle) et [assourdi](/regles/combat/conditions/assourdi) en ce qui concerne son propre environnement.\n\nUne interaction physique avec l’image révèle qu’il s’agit d’une illusion, car les choses peuvent la traverser. Une créature qui utilise une action afin d’examiner l’image peut déterminer qu’il s’agit d’une illusion en réussissant un [test](/regles/competences/tests) d’[Investigation](/regles/competences/investigation). Si une créature discerne l’illusion pour ce qu’elle est, elle peut voir à travers l’image, et tout bruit que celle-ci produit lui semble creux."
+      }
+    }
+  }
+}

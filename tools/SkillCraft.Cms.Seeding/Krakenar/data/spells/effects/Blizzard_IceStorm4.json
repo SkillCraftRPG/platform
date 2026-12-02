@@ -1,0 +1,31 @@
+﻿{
+  "Id": "fed842da-3efb-4ea5-b601-b277a40b2087",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Blizzard_IceStorm4",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"cc69984f-e29d-4b15-a418-19f76575fe93\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "60",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Blizzard_IceStorm4",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une pincée de poussière et quelques gouttes d’eau.",
+        "HtmlContent": "Une grêle de glace dure comme la pierre s’abat au sol dans un cylindre de 6 mètres de rayon et de 12 mètres de haut centré sur un point dans la portée. Chaque créature dans le cylindre doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Une créature reçoit [1d8](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) et [5d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Les grêlons transforment la zone d’effet de la tempête en [terrain difficile](/regles/aventure/mouvement/terrain-difficile) jusqu’à la fin du prochain [tour](/regles/combat/deroulement/tour) du personnage."
+      }
+    }
+  }
+}

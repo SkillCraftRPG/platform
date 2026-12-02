@@ -1,0 +1,32 @@
+﻿{
+  "Id": "a0287469-d6ae-42d1-ac81-a0c1b5594bd7",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Phantasme_PhantasmalForce",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"7f04532e-b4ab-48e2-9d67-0cb8d377ad2f\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "12",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Phantasme_PhantasmalForce",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un morceau de toison.",
+        "HtmlContent": "Le personnage forge une illusion qui s’ancre dans l’esprit d’une créature qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. La cible doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Investigation](/regles/competences/investigation). En cas d’échec, il crée un objet, une créature ou quelque autre phénomène visible fantasmagorique de son choix, qui ne doit pas être plus grand qu’un cube de 3 mètres d’arête et qui n’est perceptible que par la cible pendant la durée. Ce pouvoir n’a aucun effet sur les morts-vivants ni sur les constructions. Le fantasme inclut le son, la température et d’autres stimuli, également perceptibles seulement pour la créature.\n\nLa cible peut utiliser une [action](/regles/combat/deroulement/tour) afin d’examiner le fantasme par un [test](/regles/competences/tests) d’[Investigation](/regles/competences/investigation). En cas de réussite, la cible réalise que le fantasme est une illusion, et le pouvoir prend fin.\n\nTant qu’une cible est affectée par le pouvoir, elle traite le fantasme comme s’il était réel. Elle rationalise toute issue illogique née de son interaction avec le fantasme. Par exemple, une cible qui tente de traverser un pont fantasmagorique enjambant un gouffre chute dès qu’elle pose le pied sur le pont. Si elle survit à la [chute](/regles/aventure/environnement/chute), elle croit encore que le pont existe et invente une autre explication à sa chute ; elle a été poussée, elle a glissé, ou un vent fort l’a fait basculer.\n\nUne cible affectée est tellement convaincue de la réalité du fantasme qu’elle peut même recevoir des [dégâts](/regles/combat/degats) de l’illusion. Un fantasme créé pour paraître une créature peut attaquer la cible. De même, un fantasme créé pour paraître du feu, une mare d’acide ou de la lave peut brûler la cible. À chacun des [tours](/regles/combat/deroulement/tour) du personnage, le fantasme peut infliger [1d6](/regles/combat/degats/jet) [points de dégâts](/regles/combat/degats)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [psychiques](/regles/combat/degats/types) à la cible si celle-ci se trouve dans la zone du fantasme ou à 1,5 mètres ou moins de celui-ci, pourvu que l’illusion soit celle d’une créature ou d’un danger susceptible, de façon logique, d’infliger des dégâts, par exemple en attaquant. La cible perçoit les dégâts comme d’un type approprié à l’illusion."
+      }
+    }
+  }
+}

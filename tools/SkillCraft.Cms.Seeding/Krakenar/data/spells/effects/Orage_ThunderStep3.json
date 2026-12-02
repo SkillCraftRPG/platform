@@ -1,0 +1,30 @@
+﻿{
+  "Id": "1dcc66bd-037d-4c08-9e90-c756490a33ae",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Orage_ThunderStep3",
+    "DisplayName": "Pas tonitruant",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"08c500b5-330f-4021-8167-29a4324e5c58\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "18",
+      "IsSomatic": "false",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Orage_ThunderStep3",
+      "DisplayName": "Pas tonitruant",
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage se [téléporte](/regles/magie) vers un [espace inoccupé](/regles/aventure/mouvement/espace-occupe) qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. Immédiatement après sa disparition, un coup de tonnerre retentit, et chaque créature située à 3 mètres ou moins de l’espace qu’il a quitté doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Résistance](/regles/competences/resistance). Une créature reçoit [3d10](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de sa [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [tonnerre](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Le tonnerre peut être entendu jusqu’à 100 mètres de là.\n\nIl peut emporter des objets tant que leur poids ne dépasse pas ce qu’il peut [porter](/regles/statistiques/charge). Il peut également téléporter une créature consentante de sa [taille](/regles/especes/taille) ou moindre qui porte un [équipement](/regles/equipement) ne dépassant pas sa capacité de charge. La créature doit se trouver à 1,5 mètres ou moins de sa position lorsqu’il canalise ce pouvoir, et un [espace inoccupé](/regles/aventure/mouvement/espace-occupe) doit se trouver à 1,5 mètres ou moins de son espace de destination pour que la créature y apparaisse ; autrement, la créature est laissée derrière."
+      }
+    }
+  }
+}

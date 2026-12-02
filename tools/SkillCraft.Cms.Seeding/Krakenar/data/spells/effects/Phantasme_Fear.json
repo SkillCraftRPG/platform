@@ -1,0 +1,33 @@
+﻿{
+  "Id": "fe07b886-3822-46a4-b46d-5f6b4da54930",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Phantasme_Fear",
+    "DisplayName": "Peur",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"7f04532e-b4ab-48e2-9d67-0cb8d377ad2f\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Phantasme_Fear",
+      "DisplayName": "Peur",
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Ce pouvoir ne nécessite qu’un cœur d’une poule ou une plume blanche, et non les deux.\n\nLe personnage projette une image fantasmagorique des pires peurs d’une créature. Chaque créature dans un cône de 9 mètres doit réussir un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Discipline](/regles/competences/discipline) ou [lâcher](/regles/combat/activites/lacher) ce qu’elle tient et devenir [apeurée](/regles/combat/conditions/apeure) pendant la durée.\n\nTant qu’elle est apeurée par ce pouvoir, une créature [s’éloigner](/regles/combat/activites/deplacement) du personnage par l’itinéraire disponible le plus sûr à chacun de ses [tours](/regles/combat/deroulement/tour), à moins qu’il n’y ait nulle part où aller. Si la créature termine son tour en un endroit où elle voit pas le personnage, elle répéter jet de sauvegarde. En cas de réussite, le pouvoir prend fin pour cette créature.",
+        "Material": "Une plume blanche.",
+        "Focus": "Le cœur d’une poule."
+      }
+    }
+  }
+}

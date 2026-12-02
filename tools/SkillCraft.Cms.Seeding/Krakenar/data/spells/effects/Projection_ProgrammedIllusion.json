@@ -1,0 +1,29 @@
+﻿{
+  "Id": "49a3663c-c3c8-4f60-83c0-7f277960a7c4",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Projection_ProgrammedIllusion",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"514bc2c5-bb90-4a3b-a896-45ff2ae21bca\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Projection_ProgrammedIllusion",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Un morceau de toison et de la poussière de jade d’une valeur d’au moins 25 deniers.",
+        "HtmlContent": "Le personnage crée, l’illusion d’un objet, d’une créature ou de quelque autre phénomène visible, qui s’active dans la portée lorsqu’une condition précise se produit. L’illusion est imperceptible jusque-là. Elle ne doit pas être plus grande qu’un cube de 9 mètres d’arête. Lorsqu’il canalise le pouvoir, il décide de la façon dont l’illusion se comporte et des sons qu’elle produit. Cette prestation prévue peut durer jusqu’à 5 minutes.\n\nLorsque la condition qu’il a précisée se produit, l’illusion surgit et se déroule de la façon qu’il a décrite. Une fois la prestation achevée, elle disparaît et demeure en dormance pendant 10 minutes. Passé ce délai, elle peut de nouveau être activée. La condition de déclenchement peut être aussi générale ou aussi précise qu’il le souhaite, mais elle doit reposer sur des conditions visuelles ou audibles qui se produisent à 9 mètres ou moins de la zone. Par exemple, il peut créer une illusion de lui-même qui apparaît afin d’avertir et de détourner quiconque tente d’ouvrir une porte piégée, ou faire en sorte que l’illusion ne se déclenche que si une créature prononce un mot ou une phrase déterminés à l’avance.\n\nUne interaction physique avec l’image révèle qu’il s’agit d’une illusion, car les choses peuvent la traverser. Une créature qui utilise une action afin d’examiner l’image peut déterminer qu’il s’agit d’une illusion en réussissant un [test](/regles/competences/tests) d’[Investigation](/regles/competences/investigation). Si une créature discerne l’illusion pour ce qu’elle est, elle peut voir à travers l’image, et tout bruit que celle-ci produit lui semble creux."
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+﻿{
+  "Id": "305f6737-cd57-4af8-8208-f0c7a6d439b2",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDeGlace_ConeOfCold5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"fce0d79d-fa9a-4266-a97e-305a76ec6a87\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDeGlace_ConeOfCold5",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Un petit cône de cristal ou de verre.",
+        "HtmlContent": "Une rafale d’air glacial jaillit des mains du personnage. Chaque créature dans un cône de 18 mètres doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Résistance](/regles/competences/resistance). Une créature reçoit [8d10](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Une créature tuée par ce pouvoir devient une statue de glace jusqu’à ce qu’elle dégèle."
+      }
+    }
+  }
+}

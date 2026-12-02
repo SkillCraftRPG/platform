@@ -1,0 +1,32 @@
+﻿{
+  "Id": "d3467ee1-797b-47ab-8072-dddd8f88b68b",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Vapeurs_GaseousForm",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"0c3c71ff-b6e0-4418-8bf2-30f7471ec692\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Hour\"]",
+      "IsConcentration": "true",
+      "Range": "1",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Vapeurs_GaseousForm",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un peu de gaze et une volute de fumée.",
+        "HtmlContent": "Le personnage transforme une créature consentante qu’il touche, ainsi que tout ce qu’elle [porte](/regles/equipement) et transporte, en un nuage brumeux pendant la durée. Le pouvoir prend fin si les points de [Vitalité](/regles/statistiques/vitalite) de la créature chutent à 0. Une créature incorporelle n’est pas affectée.\n\nSous cette forme, le seul [type](/regles/aventure/mouvement/types) de [mouvement](/regles/aventure/mouvement/vitesse) de la cible est une [vitesse](/regles/aventure/mouvement/vitesse) de [vol](/regles/aventure/mouvement/types) de 3 mètres (2 points de mouvement). La cible peut entrer dans l’[espace](/regles/aventure/mouvement/espace-occupe) d’une autre créature et l’occuper. Elle est [résistante](/regles/combat/degats/efficacite) aux [dégâts](/regles/combat/degats) non magiques, et se voit conférer l’[avantage](/regles/competences/tests/avantage-desavantage) à ses [jets de sauvegarde](/regles/competences/tests/sauvegarde) d’[Athlétisme](/regles/competences/athletisme), d’[Acrobaties](/regles/competences/acrobaties) et de [Résistance](/regles/competences/resistance). Elle peut passer par de petits trous, d’étroites ouvertures et même de simples fissures, mais elle traite les liquides comme s’il s’agissait de surfaces solides. Elle ne peut [chuter](/regles/aventure/environnement/chute) et demeure en suspension dans les airs même lorsqu’elle est [assommée](/regles/combat/conditions/assomme) ou autrement [incapable](/regles/combat/conditions/incapable).\n\nSous forme de nuage brumeux, la cible ne peut parler ni [manipuler d’objets](/regles/aventure/interaction-objets), et tout objet qu’elle portait ou tenait ne peut être [lâché](/regles/combat/activites/lacher), [utilisé](/regles/combat/activites/objet) ni autrement manipulé. La cible ne peut [attaquer](/regles/combat/attaque) ni [canaliser](/regles/combat/activites/canaliser) de pouvoirs."
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+﻿{
+  "Id": "5fb0e376-4bf5-49f6-9e9b-8d3b3ddbe6af",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "TempeteDeFlammes_FlameStrike5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"8ca5ab92-d3b7-459b-a533-84844c04aa75\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "12",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "TempeteDeFlammes_FlameStrike5",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une pincée de soufre.",
+        "HtmlContent": "Une colonne verticale de feu rugit à l’emplacement que le personnage désigne. Chaque créature dans un cylindre de 3 mètres de rayon et de 12 mètres de haut centré sur un point dans la portée doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Une créature reçoit [7d8](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite."
+      }
+    }
+  }
+}

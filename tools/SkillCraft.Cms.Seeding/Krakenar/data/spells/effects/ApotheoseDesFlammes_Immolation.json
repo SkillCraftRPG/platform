@@ -1,0 +1,30 @@
+﻿{
+  "Id": "719ce07b-995a-4cf0-ac14-a85e73964ed9",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDesFlammes_Immolation",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"8b8edee9-eae0-4511-9ee0-dfa01639234e\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "18",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDesFlammes_Immolation",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Des flammes enveloppent une créature que le personnage peut [voir](/regles/aventure/environnement/vision) dans la portée. La cible doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Elle reçoit [8d6](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. En cas d’échec, la cible brûle également pendant la durée du pouvoir. La cible en flammes dégage de la [clarté](/regles/aventure/environnement/vision) dans un rayon de 9 mètres et de la [pénombre](/regles/aventure/environnement/vision) dans un rayon de 9 mètres additionnels. À la fin de chacun de ses [tours](/regles/combat/deroulement/tour), la cible répète le jet de sauvegarde. Elle reçoit [4d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, et le pouvoir prend fin en cas de réussite. Ces flammes magiques ne peuvent être éteintes par des moyens non magiques.\n\nSi les dégâts de ce pouvoir tuent une cible, celle-ci est réduite en cendres."
+      }
+    }
+  }
+}

@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "masque",
-        "MetaDescription": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Masque, un pouvoir qui change les apparences, dissimule des messages, falsifie les auras magiques et déguise plusieurs créatures par illusion.",
+        "Summary": "Déguise des créatures, cache des messages et falsifie les auras magiques.",
+        "HtmlContent": "Masque permet de changer son apparence, de cacher un message sous une écriture illusoire et de tromper les pouvoirs de détection par de fausses auras. À un niveau supérieur, le personnage peut déguiser plusieurs compagnons simultanément."
       }
     }
   }

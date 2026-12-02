@@ -1,0 +1,31 @@
+﻿{
+  "Id": "8303367b-01bc-4d8e-8b5e-5a56c9210d04",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDePierre_InvestitureOfStone",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Level": "1",
+      "Spell": "[\"5b567173-3110-41c2-8ba2-a9f6b0935e3a\"]",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDePierre_InvestitureOfStone",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Jusqu’à la fin du pouvoir, des fragments de roche s’étendent sur le corps du personnage, et celui-ci acquiert les bienfaits suivants :\n\n- Il est [résistant](/regles/combat/degats/efficacite) aux [dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types), [perforants](/regles/combat/degats/types) et [tranchants](/regles/combat/degats/types) physiques.\n- Une fois par [tour](/regles/combat/deroulement/tour), il peut utiliser une [action](/regles/combat/deroulement/tour) afin de provoquer un petit tremblement de terre au sol dans un rayon de 4,5 mètres centré sur lui. Les autres créatures situées sur ce sol doivent réussir un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties) ou être [renversées](/regles/combat/conditions/renverse).\n- Il peut [se déplacer](/regles/combat/activites/deplacement) sur le [terrain difficile](/regles/aventure/mouvement/terrain-difficile) fait de terre ou de pierre sans réduction de [vitesse](/regles/aventure/mouvement/vitesse). Il peut traverser la terre ou la pierre solide comme s’il s’agissait d’air, sans la déstabiliser, mais il ne peut y terminer son déplacement. S’il le fait, il est éjecté vers l’[espace inoccupé](/regles/aventure/mouvement/espace-occupe) le plus proche, le pouvoir prend fin, et il est [assommé](/regles/combat/conditions/assomme) jusqu’à la fin de son prochain tour."
+      }
+    }
+  }
+}

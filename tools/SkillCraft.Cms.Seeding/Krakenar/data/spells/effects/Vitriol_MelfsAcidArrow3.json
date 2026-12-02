@@ -1,0 +1,32 @@
+﻿{
+  "Id": "e96929f7-c677-4dbf-8494-b2b48b81e011",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Vitriol_MelfsAcidArrow3",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"b75d2f2d-35c6-46d3-8a88-cd11e86d91ec\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "18",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Vitriol_MelfsAcidArrow3",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Une flèche verte chatoyante file vers une cible dans la portée et éclate en une gerbe d’acide. Si l’[attaque](/regles/magie/effets/attaque) réussit, la cible reçoit [3d4](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) d’[acide](/regles/combat/degats/types) immédiatement et [2d4](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) d’[acide](/regles/combat/degats/types) à la fin de son prochain [tour](/regles/combat/deroulement/tour). En cas d’échec, la flèche éclabousse la cible, qui ne reçoit que la moitié des points de dégâts initiaux et aucun point de dégâts à la fin de son prochain tour.",
+        "Material": "De la poudre de feuille de rhubarbe.",
+        "Focus": "Un estomac de vipère."
+      }
+    }
+  }
+}

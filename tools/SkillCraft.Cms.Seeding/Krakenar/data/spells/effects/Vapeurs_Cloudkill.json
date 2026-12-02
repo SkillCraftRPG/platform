@@ -1,0 +1,31 @@
+﻿{
+  "Id": "f029f523-be68-4452-9cd6-0cbac0dc370e",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Vapeurs_Cloudkill",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"0c3c71ff-b6e0-4418-8bf2-30f7471ec692\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Vapeurs_Cloudkill",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage crée une sphère de brouillard toxique jaune-vert de 6 mètres de rayon centrée sur un point qu’il choisit dans la portée. Le brouillard se propage autour des coins. Il dure pendant la durée ou jusqu’à ce qu’un vent fort le disperse, ce qui met fin au pouvoir. Sa zone est [lourdement obscurcie](/regles/aventure/environnement/vision).\n\nLorsqu’une créature entre dans la zone du pouvoir pour la première fois pendant un [tour](/regles/combat/deroulement/tour) ou y débute son tour, elle doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Résistance](/regles/competences/resistance). La créature reçoit [6d8](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [poison](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Les créatures sont affectées même si elles [retiennent leur souffle](/regles/aventure/environnement/suffocation) ou n’ont pas besoin de respirer.\n\nAu début de chacun des tours du personnage, le brouillard s’éloigne de 3 mètres de sa position, en rampant le long de la surface du sol. Les vapeurs, plus lourdes que l’air, descendent au niveau le plus bas du terrain, allant jusqu’à s’engouffrer dans les ouvertures."
+      }
+    }
+  }
+}

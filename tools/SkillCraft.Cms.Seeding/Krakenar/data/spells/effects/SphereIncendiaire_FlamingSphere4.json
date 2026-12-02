@@ -1,0 +1,32 @@
+﻿{
+  "Id": "e9d869cc-b575-4ce1-bd60-f4e7baf1ce7e",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SphereIncendiaire_FlamingSphere4",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"33e2e6aa-f58c-4adf-aa1a-392415f90dd0\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "12",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SphereIncendiaire_FlamingSphere4",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un peu de suif, une pincée de soufre et une pincée de poudre de fer.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent (_Sphère incendaire_), mais les [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) infligés augmentent à [3d6](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance)."
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+﻿{
+  "Id": "b08ef8bf-a82a-4bc1-b4be-63d0a4a6e10d",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Marees_ControlWater",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"960a5e47-3c76-42f5-b787-6186ed3b6afd\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "60",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Marees_ControlWater",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une goutte d’eau et une pincée de poussière.",
+        "HtmlContent": "Jusqu’à la fin du pouvoir, le personnage contrôle toute eau libre à l’intérieur d’une zone qu’il choisit, formant un cube d’au plus 30 mètres d’arête. Lorsqu’il canalise ce pouvoir, il choisit l’un des effets suivants. Par une [action](/regles/combat/deroulement/tour) lors d’un [tour](/regles/combat/deroulement/tour) subséquent, il peut répéter le même effet ou en choisir un différent.\n\n- **Détournement du courant.** Il fait s’écouler l’eau courante de la zone dans une direction de son choix, même si l’eau doit franchir des obstacles, remonter des murs ou suivre d’autres directions improbables. L’eau de la zone se déplace comme il le dirige, mais, une fois qu’elle sort de la zone du pouvoir, elle reprend son cours selon le terrain. L’eau continue de se déplacer dans la direction choisie jusqu’à la fin du pouvoir ou jusqu’à ce qu’il choisisse un effet différent.\n- **Inondation.** Il fait monter le niveau de toute eau stagnante de la zone d’au plus 6 mètres. Si la zone inclut un rivage, l’eau en crue se déverse sur la terre sèche. S’il choisit une zone dans une vaste étendue d’eau, il crée plutôt une vague de 6 mètres de haut qui traverse la zone d’un côté à l’autre, puis s’abat. Tout véhicule de [taille](/regles/especes/taille) énorme ou moindre se trouvant sur le trajet de la vague est emporté avec elle jusqu’à l’autre côté. Tout véhicule de taille énorme ou moindre heurté par la vague a 25&nbsp;% de chances de chavirer. Le niveau de l’eau demeure élevé jusqu’à la fin du pouvoir ou jusqu’à ce qu’il choisisse un effet différent. Si cet effet a produit une vague, celle-ci se répète au début de son prochain tour tant que l’effet d’inondation dure.\n- **Partage des eaux.** Il écarte l’eau de la zone et crée une tranchée. La tranchée s’étend à travers la zone du pouvoir, et l’eau séparée forme un mur de chaque côté. La tranchée demeure jusqu’à la fin du pouvoir ou jusqu’à ce qu’il choisisse un effet différent. L’eau comble ensuite lentement la tranchée au cours du round suivant, jusqu’à ce que le niveau normal soit rétabli.\n- **Tourbillon.** Cet effet exige une étendue d’eau d’au moins 15 mètres de côté et de 7,5 mètres de profondeur. Il fait se former un tourbillon au centre de la zone. Le tourbillon forme un vortex de 1,5 mètres de large à la base, d’au plus 15 mètres de large au sommet et de 7,5 mètres de haut. Toute créature ou tout objet qui se trouve dans l’eau à 7,5 mètres ou moins du vortex est attiré de 3 mètres vers celui-ci. Une créature peut s’éloigner du vortex à la nage en réussissant un [test](/regles/competences/tests) d’[Athlétisme](/regles/competences/athletisme).\n  - Lorsqu’une créature entre dans le vortex pour la première fois pendant un tour ou qu’elle y débute son tour, elle doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’Athlétisme. En cas d’échec, elle reçoit [2d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) et est prise dans le vortex jusqu’à la fin du pouvoir. En cas de réussite, elle ne reçoit que la moitié des points de dégâts et n’est pas prise dans le vortex. Une créature prise dans le vortex peut utiliser son action afin de tenter de s’en éloigner à la nage comme décrit ci-dessus, mais son test d’Athlétisme est affligé du [désavantage](/regles/competences/tests/avantage-desavantage).\n  - La première fois à chaque tour qu’un objet entre dans le vortex, l’objet reçoit [2d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types). Ces dégâts se produisent à chaque round tant que l’objet demeure dans le vortex."
+      }
+    }
+  }
+}

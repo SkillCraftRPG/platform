@@ -1,0 +1,31 @@
+﻿{
+  "Id": "b9027073-e7ab-4c50-b49b-9effa9fbefc1",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "BarriereArdente_FireShield",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"3c19ee62-08c7-4742-b536-6e02e1bdd93b\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "BarriereArdente_FireShield",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un morceau de phosphore.",
+        "HtmlContent": "De fines flammes ténues enveloppent le corps du personnage pendant la durée. Elles dégagent de la [clarté](/regles/aventure/environnement/vision) dans un rayon de 3 mètres et de la [pénombre](/regles/aventure/environnement/vision) dans un rayon de 3 mètres additionnels. Il peut mettre fin au pouvoir plus tôt en utilisant une [action](/regles/combat/deroulement/tour) afin de le dissiper. Les flammes lui procurent un bouclier chaud ou un bouclier froid, à son choix. Le bouclier chaud le rend [résistant](/regles/combat/degats/efficacite) aux [dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types), et le bouclier froid le rend résistant aux dégâts de [feu](/regles/combat/degats/types).\n\nÉgalement, chaque fois qu’une créature située à 1,5 mètres ou moins de sa position réussit une [attaque de mêlée](/regles/combat/attaque) dirigée contre lui, le bouclier s’embrase. L’attaquant reçoit [2d8](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) points de dégâts de [feu](/regles/combat/degats/types) (si bouclier chaud) ou de [froid](/regles/combat/degats/types) (si bouclier froid)."
+      }
+    }
+  }
+}

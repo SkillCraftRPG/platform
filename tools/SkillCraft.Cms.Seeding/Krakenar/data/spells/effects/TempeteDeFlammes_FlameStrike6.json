@@ -1,0 +1,31 @@
+﻿{
+  "Id": "cac958e8-cca2-4f51-8689-086701232586",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "TempeteDeFlammes_FlameStrike6",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"8ca5ab92-d3b7-459b-a533-84844c04aa75\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "12",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "TempeteDeFlammes_FlameStrike6",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une pincée de soufre.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent, mais les [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) infligés augmentent à [8d8](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance)."
+      }
+    }
+  }
+}

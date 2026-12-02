@@ -1,0 +1,31 @@
+﻿{
+  "Id": "197ac673-d0aa-43a6-b2bc-0893ba982b04",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDeGlace_ConeOfCold7",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"fce0d79d-fa9a-4266-a97e-305a76ec6a87\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDeGlace_ConeOfCold7",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Un petit cône de cristal ou de verre.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent, mais les [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) infligés augmentent à [9d10](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance)."
+      }
+    }
+  }
+}

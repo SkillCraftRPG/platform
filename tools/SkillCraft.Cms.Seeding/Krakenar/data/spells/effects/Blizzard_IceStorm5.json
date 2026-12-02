@@ -1,0 +1,31 @@
+﻿{
+  "Id": "ecc3645a-6ca1-409d-986a-e76fedb9f0cc",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Blizzard_IceStorm5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"cc69984f-e29d-4b15-a418-19f76575fe93\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "60",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Blizzard_IceStorm5",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent, mais le personnage ajoute la totalité de sa [Puissance](/regles/statistiques/puissance) aux [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) et de [froid](/regles/combat/degats/types) infligés plutôt que seulement la moitié.",
+        "Material": "Une pincée de poussière et quelques gouttes d’eau."
+      }
+    }
+  }
+}

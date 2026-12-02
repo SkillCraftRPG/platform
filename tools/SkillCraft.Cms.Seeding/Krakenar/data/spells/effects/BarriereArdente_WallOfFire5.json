@@ -1,0 +1,32 @@
+﻿{
+  "Id": "72781e73-b21f-471d-9394-1a848681ceed",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "BarriereArdente_WallOfFire5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"3c19ee62-08c7-4742-b536-6e02e1bdd93b\"]",
+      "Level": "2",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true",
+      "CastingTime": "[\"2\"]"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "BarriereArdente_WallOfFire5",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un morceau de phosphore.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau 3, mais les [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) infligés augmentent à [8d6](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) lorsque le mur apparaît et lorsqu’une créature termine son [tour](/regles/combat/deroulement/tour) en étant située à 3 mètres ou moins de la surface ardente du mur."
+      }
+    }
+  }
+}

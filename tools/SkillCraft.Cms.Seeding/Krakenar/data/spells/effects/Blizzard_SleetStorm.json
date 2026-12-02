@@ -1,0 +1,32 @@
+﻿{
+  "Id": "2d762c02-9025-420b-be15-752e995a0b41",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Blizzard_SleetStorm",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"cc69984f-e29d-4b15-a418-19f76575fe93\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Blizzard_SleetStorm",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une pincée de poussière et quelques gouttes d’eau.",
+        "HtmlContent": "Jusqu’à la fin du pouvoir, une pluie verglaçante et du grésil tombent dans un cylindre de 6 mètres de haut et de 12 mètres de rayon centré sur un point que le personnage choisit dans la portée. La zone est [lourdement obscurcie](/regles/aventure/environnement/vision), et les flammes exposées qui s’y trouvent s’éteignent. Le sol de la zone est couvert de glace glissante, ce qui en fait du [terrain difficile](/regles/aventure/mouvement/terrain-difficile). Lorsqu’une créature entre dans la zone du pouvoir pour la première fois pendant un [tour](/regles/combat/deroulement/tour) ou y débute son tour, elle doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). En cas d’échec, elle tombe [renversée](/regles/combat/conditions/renverse). Si une créature débute son tour dans la zone du pouvoir et se [concentre](/regles/combat/activites/concentration) sur un pouvoir, elle doit réussir un jet de sauvegarde de [Résistance](/regles/competences/resistance) ou perdre sa [concentration](/regles/magie/parametres/duree)."
+      }
+    }
+  }
+}

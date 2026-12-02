@@ -1,0 +1,32 @@
+﻿{
+  "Id": "e1c6a262-2d1d-4876-8d9b-11eab7c3ad79",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Vapeurs_StinkingCloud",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"0c3c71ff-b6e0-4418-8bf2-30f7471ec692\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "18",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Vapeurs_StinkingCloud",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un œuf pourri et une feuille de chou puant.",
+        "HtmlContent": "Le personnage crée une sphère de gaz jaune nauséabond de 6 mètres de rayon centrée sur un point dans la portée. Le nuage se propage autour des coins, et sa zone est [lourdement obscurcie](/regles/aventure/environnement/vision). Le nuage demeure en suspension dans l’air pendant la durée.\n\nChaque créature entièrement située dans le nuage au début de son [tour](/regles/combat/deroulement/tour) doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Résistance](/regles/competences/resistance) contre le poison. En cas d’échec, la créature perd une [action](/regles/combat/deroulement/tour) pendant ce tour à vomir et à tituber. Elle est également [empoisonnée](/regles/combat/conditions/empoisonne) et ne peut effectuer d’[activité](/regles/combat/activites) nécessitant plus d’une action. Les créatures qui n’ont pas besoin de [respirer](/regles/aventure/environnement/suffocation) ou qui sont immunisées au [poison](/regles/combat/degats/types) réussissent automatiquement ce jet de sauvegarde.\n\nUn vent modéré (au moins 15 kilomètres à l’heure) disperse le nuage après 4 [rounds](/regles/combat/deroulement). Un vent fort (au moins 30 kilomètres à l’heure) le disperse après un round."
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+﻿{
+  "Id": "5ce129e2-03a0-40ae-b416-6ed2ce8c464a",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Cyclone_ChainLightning",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"27e3b84c-f3e6-470e-8f83-4ec11a844ca7\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Cyclone_ChainLightning",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage crée un éclair qui fuse vers une cible de son choix qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. Trois éclairs jaillissent ensuite de cette cible vers jusqu’à trois autres cibles, chacune devant se trouver à 9 mètres ou moins de la première. Une cible peut être une créature ou un objet, et ne peut être visée que par un seul des éclairs. Une cible doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Elle reçoit [9d10](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [foudre](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite.",
+        "Focus": "Un peu de fourrure ; une tige d’ambre, de verre ou de cristal ; et trois épingles d’argent."
+      }
+    }
+  }
+}

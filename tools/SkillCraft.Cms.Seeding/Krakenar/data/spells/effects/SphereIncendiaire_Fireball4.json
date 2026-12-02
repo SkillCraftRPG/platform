@@ -1,0 +1,31 @@
+﻿{
+  "Id": "322fd24c-6ee1-4b74-ad06-9b9be8d853b8",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SphereIncendiaire_Fireball4",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"33e2e6aa-f58c-4adf-aa1a-392415f90dd0\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SphereIncendiaire_Fireball4",
+      "DisplayName": "Explosion",
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une minuscule boule de guano de chauve-souris et de soufre.",
+        "HtmlContent": "Un trait lumineux jaillit du doigt tendu du personnage jusqu’à un point de son choix dans la portée, puis s’épanouit dans un grondement sourd en une explosion de flammes. Chaque créature dans un rayon de 6 mètres autour de ce point doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Une cible reçoit [10d6](/regles/combat/degats/jet) [points de dégâts](/regles/combat/degats)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite.\n\nLe feu se propage autour des coins. Il enflamme les objets inflammables de la zone qui ne sont ni portés ni tenus."
+      }
+    }
+  }
+}

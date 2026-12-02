@@ -1,0 +1,31 @@
+﻿{
+  "Id": "3fda0e54-1753-4d42-a80c-e4496616b27d",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Cyclone_ControlWinds",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"27e3b84c-f3e6-470e-8f83-4ec11a844ca7\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Hour\"]",
+      "IsConcentration": "true",
+      "Range": "60",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Cyclone_ControlWinds",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage prend le contrôle de l’air dans un cube de 30 mètres d’arête qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. Lorsqu’il canalise le pouvoir, il choisit l’un des effets suivants. L’effet dure pendant la durée du pouvoir, à moins qu’il n’utilise une [action](/regles/combat/deroulement/tour) lors d’un tour subséquent afin de passer à un effet différent. Il peut également utiliser une action afin d’interrompre temporairement l’effet ou de relancer un effet qu’il a interrompu.\n\n- **Courant ascendant.** Il provoque un courant ascendant soutenu dans le cube, s’élevant depuis le bord inférieur du cube. Les créatures qui terminent une [chute](/regles/aventure/environnement/chute) dans le cube ne reçoivent que la moitié des [dégâts](/regles/combat/degats) de chute. Lorsqu’une créature dans le cube effectue un [saut en hauteur](/regles/aventure/mouvement/types), elle peut sauter jusqu’à 3 mètres plus haut que la normale.\n- **Courant descendant.** Il provoque un souffle soutenu de vent fort descendant depuis le sommet du cube. Les [attaques physiques à distance](/regles/combat/attaque/distance) qui traversent le cube ou qui sont effectuées contre des cibles à l’intérieur voient leur [test](/regles/competences/tests) affligé du [désavantage](/regles/competences/tests/avantage-desavantage). Une créature doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Athlétisme](/regles/competences/athletisme) si elle [vole](/regles/aventure/mouvement/types) dans le cube pour la première fois pendant un [tour](/regles/combat/deroulement/tour) ou si elle y débute son tour en volant. En cas d’échec, la créature est [renversée](/regles/combat/conditions/renverse).\n- **Rafales.** Un vent se lève dans le cube, soufflant continuellement dans une direction horizontale de son choix. Il choisit l’intensité du vent : calme, modéré ou fort. Si le vent est modéré ou fort, les [attaques physiques à distance](/regles/combat/attaque/distance) qui le traversent ou qui sont effectuées contre des cibles dans le cube voient leur [test](/regles/competences/tests) affligé du [désavantage](/regles/competences/tests/avantage-desavantage). Si le vent est fort, toute créature qui se déplace contre le vent voit sa [vitesse](/regles/aventure/mouvement/vitesse) réduite de moitié."
+      }
+    }
+  }
+}

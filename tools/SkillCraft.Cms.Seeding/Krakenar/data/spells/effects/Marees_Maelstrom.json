@@ -1,0 +1,32 @@
+﻿{
+  "Id": "4801e305-0a27-47fc-9a6c-9ce5ff160dcc",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Marees_Maelstrom",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"960a5e47-3c76-42f5-b787-6186ed3b6afd\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Marees_Maelstrom",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un parchemin ou une feuille de papier en forme d’entonnoir.",
+        "HtmlContent": "Une masse d’eau de 1,5 mètres de profondeur apparaît et tourbillonne dans un rayon de 9 mètres centré sur un point que le personnage peut [voir](/regles/aventure/environnement/vision) dans la portée. Ce point doit se trouver au sol ou dans une étendue d’eau. Jusqu’à la fin du pouvoir, cette zone est du [terrain difficile](/regles/aventure/mouvement/terrain-difficile), et toute créature qui y débute son [tour](/regles/combat/deroulement/tour) doit réussir un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Athlétisme](/regles/competences/athletisme) ou recevoir [6d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) et être attirée de 3 mètres vers le centre."
+      }
+    }
+  }
+}

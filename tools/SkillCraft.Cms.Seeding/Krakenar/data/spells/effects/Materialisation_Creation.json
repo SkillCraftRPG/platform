@@ -1,0 +1,29 @@
+﻿{
+  "Id": "9938524e-190d-40ca-8795-7a4d851fa32d",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Materialisation_Creation",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"fc4d8d26-17f7-4b9c-b65e-0a044dbcedbc\"]",
+      "Level": "1",
+      "CastingTime": "[\"1m\"]",
+      "Range": "6",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Materialisation_Creation",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un minuscule fragment de matière du même type que l’objet que le personnage compte créer.",
+        "HtmlContent": "Le personnage puise dans l’énergie magique afin de créer, dans la portée, un objet non vivant de matière végétale : étoffes, corde, bois ou matière semblable. Il peut également employer ce pouvoir afin de créer des objets minéraux, tels que de la pierre, du cristal ou du métal. L’objet créé ne doit pas dépasser un cube de 3 mètres d’arête, et sa forme comme sa matière doivent être de celles qu’il a déjà vues. La durée dépend de la matière de l’objet. Si l’objet est composé de plusieurs matières, on retient la durée la plus courte. Toute matière créée par ce pouvoir, employée comme [composante](/regles/magie/parametres/composantes) d’un autre pouvoir, fait échouer ce dernier.\n\n<table class=\"table table-sm text-center\">\n  <thead>\n    <tr>\n      <th scope=\"col\" class=\"w-50\">Matière</th>\n      <th scope=\"col\" class=\"w-50\">Durée</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Matière végétale</td>\n      <td>1 jour</td>\n    </tr>\n    <tr>\n      <td>Pierre ou cristal</td>\n      <td>12 heures</td>\n    </tr>\n    <tr>\n      <td>Métaux précieux</td>\n      <td>1 heure</td>\n    </tr>\n    <tr>\n      <td>Gemmes</td>\n      <td>10 minutes</td>\n    </tr>\n    <tr>\n      <td>Métal magique</td>\n      <td>1 minute</td>\n    </tr>\n  </tbody>\n</table>"
+      }
+    }
+  }
+}

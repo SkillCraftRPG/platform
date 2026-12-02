@@ -1,7 +1,7 @@
 ﻿{
   "Id": "4822c445-0871-4ba9-8179-fa53931dd0b1",
   "Invariant": {
-    "IsPublished": false,
+    "IsPublished": true,
     "UniqueName": "nainsurges-reme",
     "DisplayName": "Rême",
     "Description": null,
@@ -13,7 +13,7 @@
   },
   "Locales": {
     "fr": {
-      "IsPublished": false,
+      "IsPublished": true,
       "UniqueName": "nainsurges-reme",
       "DisplayName": "Rême",
       "Description": null,

@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "cryosphere",
-        "MetaDescription": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Cryosphère, un pouvoir qui érige des murs de glace et projette des globes de froid explosifs capables de geler l’eau et de piéger des ennemis.",
+        "Summary": "Érige des murs de glace et projette des sphères glaciales qui gèlent l’eau.",
+        "HtmlContent": "Cryosphère permet d’ériger un mur de glace qui blesse à son apparition et laisse un froid mordant lorsqu’il est détruit. Le personnage peut aussi projeter un globe glacial qui explose sur une zone, gèle les eaux et piège les nageurs dans la glace."
       }
     }
   }

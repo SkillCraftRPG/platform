@@ -1,0 +1,29 @@
+﻿{
+  "Id": "19c40d7b-82e5-4d81-873b-63f78fe937b0",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Materialisation_Simulacrum",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"fc4d8d26-17f7-4b9c-b65e-0a044dbcedbc\"]",
+      "Level": "2",
+      "CastingTime": "[\"12h\"]",
+      "Range": "1",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Materialisation_Simulacrum",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Voir la description.",
+        "HtmlContent": "Le personnage place des cheveux, des rognures d’ongles ou un autre fragment du corps d’une bête ou d’un humanoïde dans de la neige ou de la glace en quantité suffisante pour façonner une copie grandeur nature de la créature dupliquée, puis la saupoudre de poudre de rubis d’une valeur de 1500 deniers.\n\nLe personnage façonne un double illusoire d’une bête ou d’un humanoïde qui demeure dans la portée pendant toute la durée de l’incantation. Le double est une créature, partiellement réelle et formée de glace ou de neige. Il peut entreprendre des [actions](/regles/combat/activites) et être autrement affecté comme une créature normale. Il paraît identique à l’original, mais sa [Vitalité](/regles/statistiques/vitalite) et son [Énergie](/regles/statistiques/energie) maximales sont réduites à la moitié de celles de la créature dupliquée, et il est formé sans [équipement](/regles/equipement). Pour le reste, l’illusion reprend toutes les caractéristiques de la créature qu’elle duplique, à l’exception qu’il est une construction.\n\nLe simulacre est [amical](/regles/aventure/interaction-sociale) envers le personnage et les créatures qu’il désigne. Il obéit aux ordres que le personnage prononce, [se déplace](/regles/combat/activites/deplacement) et agit selon ses volontés pendant le [tour](/regles/combat/deroulement/tour) du personnage. Il est incapable d’apprendre ou de gagner en puissance : il n’augmente donc jamais de [niveau](/regles/personnages/progression/niveau), ni aucune autre de ses capacités.\n\nSi le simulacre a perdu des points de Vitalité ou d’Énergie, le personnage peut le réparer dans un laboratoire alchimique, au moyen d’herbes et de minéraux rares d’une valeur de 100 deniers par point de Vitalité que le simulacre [récupère](/regles/combat/degats/soins). Il récupère également un point d’Énergie pour chaque point de Vitalité récupéré. Le simulacre persiste jusqu’à ce que ses points de Vitalité chutent à 0 ; il redevient alors neige et fond instantanément.\n\nS’il canalise de nouveau ce pouvoir, tout double actuellement actif qu’il a créé avec celui-ci est instantanément détruit."
+      }
+    }
+  }
+}

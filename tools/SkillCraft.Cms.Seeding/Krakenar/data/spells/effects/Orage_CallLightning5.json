@@ -1,0 +1,31 @@
+﻿{
+  "Id": "abff3018-e045-4bf3-bed4-0e626b5dcc30",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Orage_CallLightning5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"08c500b5-330f-4021-8167-29a4324e5c58\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Orage_CallLightning5",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau 3 (_Orage_), mais les [points de dégâts](/regles/combat/degats) de [foudre](/regles/combat/degats/types) infligés augmentent de deux [dés de dégâts](/regles/combat/degats/jet)."
+      }
+    }
+  }
+}

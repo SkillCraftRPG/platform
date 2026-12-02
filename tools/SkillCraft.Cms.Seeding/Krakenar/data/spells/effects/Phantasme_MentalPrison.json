@@ -1,0 +1,31 @@
+﻿{
+  "Id": "e67f1e9d-f4d7-49dc-a7e6-66cc631abc45",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Phantasme_MentalPrison",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"7f04532e-b4ab-48e2-9d67-0cb8d377ad2f\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "12",
+      "IsVerbal": "false",
+      "IsSomatic": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Phantasme_MentalPrison",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage tente d’enfermer une créature dans une cellule illusoire que seule celle-ci perçoit. Une créature qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Investigation](/regles/competences/investigation). La cible réussit automatiquement si elle est immunisée aux [charmes](/regles/combat/conditions/charme).\n\nEn cas de réussite, la cible reçoit [1d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [psychiques](/regles/combat/degats/types), et le pouvoir prend fin. En cas d’échec, la cible reçoit les points de dégâts et le personnage fait paraître dangereuse, d’une manière quelconque, la zone immédiatement autour de l’[espace](/regles/aventure/mouvement/espace-occupe) de la cible. Il peut faire en sorte que la cible se perçoive entourée de feu, de rasoirs flottants ou de gueules hideuses aux crocs dégoulinants.\n\nQuelle que soit la forme de l’illusion, la cible ne peut rien [voir](/regles/aventure/environnement/vision) ni [entendre](/regles/combat/conditions/assourdi) au-delà de celle-ci et est [restreinte](/regles/combat/conditions/restreint) pendant la durée du pouvoir. Si la cible est déplacée hors de l’illusion, effectue une [attaque de mêlée](/regles/combat/attaque/melee) à travers celle-ci, ou fait passer une partie quelconque de son corps à travers celle-ci, la cible reçoit [3d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [psychiques](/regles/combat/degats/types), et le pouvoir prend fin."
+      }
+    }
+  }
+}

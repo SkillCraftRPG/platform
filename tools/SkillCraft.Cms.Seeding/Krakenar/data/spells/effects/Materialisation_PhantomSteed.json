@@ -1,0 +1,31 @@
+﻿{
+  "Id": "55451b65-d101-4e1c-b845-a07299c0bb76",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Materialisation_PhantomSteed",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"fc4d8d26-17f7-4b9c-b65e-0a044dbcedbc\"]",
+      "Level": "0",
+      "CastingTime": "[\"1m\"]",
+      "IsRitual": "true",
+      "Duration": "8",
+      "DurationUnit": "[\"Hour\"]",
+      "Range": "6",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Materialisation_PhantomSteed",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Une créature quasi réelle de grande [taille](/regles/especes/taille), semblable à un cheval, apparaît sur le sol dans un [espace inoccupé](/regles/aventure/mouvement/espace-occupe) de son choix situé dans la portée. Le personnage décide de l’apparence de la créature, mais elle est équipée d’une selle, d’un mors et d’une bride. Tout [équipement](/regles/equipement/montures-vehicules) créé par le pouvoir disparaît dans une bouffée de fumée s’il est emporté à plus de 3 mètres du destrier.\n\nPendant la durée, le personnage, ou une créature de son choix, peut [monter](/regles/aventure/mouvement/types) le destrier. La créature utilise les caractéristiques d’un [cheval de course](/regles/equipement/montures-vehicules), mais sa [vitesse](/regles/aventure/mouvement/vitesse) de [marche](/regles/aventure/mouvement/types) est de 1,5 mètre par seconde (6 points de mouvement). Sa vitesse de [voyage](/regles/aventure/mouvement/voyage) est de 2 lieues par heure, et elle peut doubler cette vitesse pendant une heure pendant la durée du pouvoir, comme le cheval de course. Lorsque le pouvoir prend fin, le destrier s’estompe progressivement, laissant au cavalier une minute pour [mettre pied à terre](/regles/aventure/mouvement/types). Le pouvoir prend fin si le personnage utilise une [action](/regles/combat/deroulement/tour) afin de renvoyer le destrier, ou si celui-ci reçoit des [dégâts](/regles/combat/degats)."
+      }
+    }
+  }
+}

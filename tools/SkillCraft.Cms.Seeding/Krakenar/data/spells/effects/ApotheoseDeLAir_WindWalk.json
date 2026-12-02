@@ -1,0 +1,31 @@
+﻿{
+  "Id": "0f77a5f5-e2ee-4726-a102-acd518a8cbf6",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDeLAir_WindWalk",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"d4c44d63-7f38-4eb7-a71f-570fe81ec781\"]",
+      "Level": "2",
+      "CastingTime": "[\"1m\"]",
+      "Duration": "8",
+      "DurationUnit": "[\"Hour\"]",
+      "Range": "6",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDeLAir_WindWalk",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Du feu et de l’eau bénite.",
+        "HtmlContent": "Le personnage et jusqu’à dix créatures consentantes qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée prennent une forme gazeuse pendant la durée, apparaissant comme des volutes de nuage. Sous cette forme nuageuse, une créature a une [vitesse](/regles/aventure/mouvement/vitesse) de [vol](/regles/aventure/mouvement/types) de 15 mètres par seconde (60 points de mouvement) et est [résistante](/regles/combat/degats/efficacite) aux [dégâts](/regles/combat/degats) [physiques](/regles/combat/degats/types). Les seules [actions](/regles/combat/activites) qu’une créature peut entreprendre sous cette forme sont [se déplacer](/regles/combat/activites/deplacement) ou revenir à sa forme normale. Revenir à la forme normale exige une minute, pendant laquelle la créature est [incapable](/regles/combat/conditions/incapable) et ne peut se déplacer. Jusqu’à la fin du pouvoir, une créature peut reprendre la forme nuageuse, ce qui exige également une minute de transformation. Si une créature est sous forme nuageuse et en vol lorsque l’effet prend fin, elle descend de 18 mètres par [round](/regles/combat/deroulement) pendant une minute jusqu’à atterrir, ce qu’elle fait en sécurité. Si elle ne peut atterrir après une minute, elle [chute](/regles/aventure/environnement/chute) sur la distance restante."
+      }
+    }
+  }
+}

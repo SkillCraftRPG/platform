@@ -1,0 +1,31 @@
+﻿{
+  "Id": "f54bf160-3731-4976-9983-8b46142a1637",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDeLAir_InvestitureOfWind",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"d4c44d63-7f38-4eb7-a71f-570fe81ec781\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDeLAir_InvestitureOfWind",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Jusqu’à la fin du pouvoir, le vent tourbillonne autour du personnage, et celui-ci acquiert les bienfaits suivants :\n\n- Le [test](/regles/competences/tests) des [attaques physiques à distance](/regles/combat/attaque/distance) le prenant comme cible est affligé du [désavantage](/regles/competences/tests/avantage-desavantage).\n- Il acquiert une [vitesse](/regles/aventure/mouvement/vitesse) de [vol](/regles/aventure/mouvement/types) de 3 mètres par seconde (12 points de mouvement). S’il vole encore lorsque le pouvoir prend fin, il [chute](/regles/aventure/environnement/chute), à moins qu’il puisse empêcher sa chute.\n- Une fois par [tour](/regles/combat/deroulement/tour), il peut utiliser une [action](/regles/combat/deroulement/tour) afin de créer un cube de vent tourbillonnant de 4,5 mètres d’arête centré sur un point qu’il peut [voir](/regles/aventure/environnement/vision) situé à 18 mètres ou moins de sa position. Chaque créature dans cette zone doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Résistance](/regles/competences/resistance). Une créature reçoit [2d8](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Si une créature de [taille](/regles/especes/taille) grande ou inférieure échoue le jet, elle est également repoussée d’au plus 3 mètres loin du centre du cube."
+      }
+    }
+  }
+}

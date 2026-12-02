@@ -1,0 +1,31 @@
+﻿{
+  "Id": "9dec2fde-212e-43c5-a38a-bd8843e72f58",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Masque_NystulsMagicAura",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "CastingTime": "[\"2\"]",
+      "Spell": "[\"766913c2-2b6e-432d-ab25-a4001e45cc88\"]",
+      "Level": "1",
+      "Duration": "1",
+      "DurationUnit": "[\"Day\"]",
+      "Range": "1",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Masque_NystulsMagicAura",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un petit carré de soie.",
+        "HtmlContent": "Le personnage place une illusion sur une créature ou un objet qu’il touche, de sorte que les pouvoirs de [divination](/regles/astromancie/divination) révèlent de fausses informations à son sujet. La cible peut être une créature consentante, ou un objet qui n’est ni porté ni transporté par une autre créature. Lorsqu’il canalise le pouvoir, il choisit l’un des effets suivants, ou les deux. L’effet dure pendant la durée. S’il canalise ce pouvoir sur la même créature ou le même objet chaque jour pendant 30 jours, en y appliquant chaque fois le même effet, l’illusion dure jusqu’à ce qu’elle soit dissipée.\n\n- **Fausse aura.** Il modifie la façon dont la cible apparaît aux pouvoirs et effets magiques qui détectent les auras magiques, tels que [Protection contre la magie](/regles/magie/pouvoirs/protection-contre-la-magie). Il peut faire paraître magique un objet non magique, faire paraître non magique un objet magique, ou modifier l’aura magique de l’objet afin qu’elle semble appartenir à un [cercle de magie](/regles/astromancie) de son choix. Lorsqu’il applique cet effet à un objet, il peut rendre la fausse magie apparente à toute créature qui manipule l’objet.\n- **Masque.** Il modifie la façon dont la cible apparaît aux pouvoirs et effets magiques qui détectent les types de créatures, tels que la [Perception divine](/regles/specialisations/inquisiteur) de l’[Inquisiteur](/regles/specialisations/inquisiteur), le pouvoir [Protection contre le bien et le mal](/regles/magie/pouvoirs/protection-contre-le-bien-et-le-mal) ou le déclencheur du pouvoir [Glyphe](/regles/magie/pouvoirs/glyphe). Il choisit un type de créature, et les autres pouvoirs et effets magiques traitent la cible comme si elle était une créature de ce type ou de cet alignement."
+      }
+    }
+  }
+}

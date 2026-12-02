@@ -1,0 +1,30 @@
+﻿{
+  "Id": "aec8dde8-d4fe-4f47-a5e3-c7bbf8a8cff7",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "ApotheoseDeLAir_SteelWindStrike",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"d4c44d63-7f38-4eb7-a71f-570fe81ec781\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "6",
+      "IsSomatic": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "ApotheoseDeLAir_SteelWindStrike",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Une arme de mêlée d’une valeur d’au moins 1 denier.",
+        "HtmlContent": "Le personnage brandit l’arme utilisée pour canaliser le pouvoir, puis disparaît pour frapper comme le vent. Il désigne jusqu’à cinq créatures qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. Il tente une [attaque](/regles/magie/effets/attaque) de mêlée contre chaque cible. En cas de réussite, une cible reçoit [8d8](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [force](/regles/combat/degats/types).\n\nIl peut ensuite se [téléporter](/regles/magie) vers un [espace inoccupé](/regles/aventure/mouvement/espace-occupe) qu’il peut voir situé à 1,5 mètres ou moins de l’une des cibles qu’il a touchées ou manquées."
+      }
+    }
+  }
+}

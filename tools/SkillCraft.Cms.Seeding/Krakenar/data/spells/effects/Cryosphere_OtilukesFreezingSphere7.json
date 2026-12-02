@@ -1,0 +1,31 @@
+﻿{
+  "Id": "7b62cfd6-aed8-49e5-b89e-08cefbc24a1a",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Cryosphere_OtilukesFreezingSphere7",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"700c0e53-73da-45fa-ab62-d771938b5135\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "60",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Cryosphere_OtilukesFreezingSphere7",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Une petite sphère de cristal.",
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent, mais les [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) infligés augmentent à [7d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance)."
+      }
+    }
+  }
+}

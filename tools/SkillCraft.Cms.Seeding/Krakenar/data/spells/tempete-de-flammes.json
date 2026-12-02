@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "tempete-de-flammes",
-        "MetaDescription": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Tempête de flammes, un pouvoir qui fait jaillir des colonnes de feu et déchaîne une tempête ardente pour embraser plusieurs ennemis.",
+        "Summary": "Fait jaillir des colonnes de feu et déchaîne une tempête de flammes vives.",
+        "HtmlContent": "Tempête de flammes permet de faire surgir une colonne de feu qui brûle les créatures dans une zone ciblée. À son apogée, le personnage invoque une tempête de flammes répartie en plusieurs cubes, capable d'embraser ses ennemis et les objets alentour."
       }
     }
   }

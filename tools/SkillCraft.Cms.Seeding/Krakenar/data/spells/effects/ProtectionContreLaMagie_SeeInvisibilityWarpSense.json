@@ -24,7 +24,7 @@
       "DisplayName": "Détection",
       "Description": null,
       "FieldValues": {
-        "Material": "une pincée de talc et une légère saupoudrée d’argent en poudre.",
+        "Material": "Une pincée de talc et une légère saupoudrée d’argent en poudre.",
         "HtmlContent": "Pendant la durée, le personnage voit les créatures et objets [invisibles](/regles/combat/conditions/invisible) comme s’ils étaient visibles, et il peut voir dans la dimension éthérée. Les créatures et objets éthérés apparaissent fantomatiques et translucides. Il détecte également la présence des portails inactifs situés à 9 mètres ou moins de sa position."
       }
     }

@@ -1,0 +1,32 @@
+﻿{
+  "Id": "bb9eb748-e8bd-4706-8782-8198ec70c0fc",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SphereIncendiaire_MelfsMinuteMeteors3",
+    "DisplayName": "Météores",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"33e2e6aa-f58c-4adf-aa1a-392415f90dd0\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SphereIncendiaire_MelfsMinuteMeteors3",
+      "DisplayName": "Météores",
+      "Description": null,
+      "FieldValues": {
+        "Focus": "Du salpêtre, du soufre et du goudron de pin façonnés en une perle.",
+        "HtmlContent": "Le personnage crée six minuscules météores dans son espace. Ils flottent dans les airs et orbitent autour de lui pendant la durée. Lorsqu’il canalise le pouvoir, et par une [action](/regles/combat/deroulement/tour) à chacun de ses [tours](/regles/combat/deroulement/tour) suivants, il peut en dépenser un ou deux, les projetant vers un ou plusieurs points de son choix situés à 36 mètres ou moins de sa position. Dès qu’un météore atteint sa destination ou heurte une surface solide, il explose. Chaque créature située à 1,5 mètres ou moins du point d’explosion doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Elle reçoit [1d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite."
+      }
+    }
+  }
+}

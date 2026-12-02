@@ -1,0 +1,32 @@
+﻿{
+  "Id": "98cf2acd-a886-4916-b672-0f68df40ece3",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "BarriereArdente_WallOfFire3",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"3c19ee62-08c7-4742-b536-6e02e1bdd93b\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "BarriereArdente_WallOfFire3",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un morceau de phosphore.",
+        "HtmlContent": "Le personnage crée un mur de feu sur une surface solide dans la portée. Il peut lui donner jusqu’à 18 mètres de long, 6 mètres de haut et 30 centimètres d’épaisseur, ou en faire un mur annulaire d’au plus 6 mètres de diamètre, 6 mètres de haut et 30 centimètres d’épaisseur. Le mur est opaque et dure pendant la durée. Lorsque le mur apparaît, chaque créature dans sa zone doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). Une créature reçoit [6d6](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite.\n\nUne face du mur, choisie par le personnage lorsqu’il canalise le pouvoir, inflige les mêmes points de dégâts de feu à chaque créature qui termine son [tour](/regles/combat/deroulement/tour) à 3 mètres ou moins de cette face ou à l’intérieur du mur. Une créature reçoit les mêmes dégâts lorsqu’elle entre dans le mur pour la première fois pendant un tour ou qu’elle y termine son tour. L’autre face du mur n’inflige aucun dégât."
+      }
+    }
+  }
+}

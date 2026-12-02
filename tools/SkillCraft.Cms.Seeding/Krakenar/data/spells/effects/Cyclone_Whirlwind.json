@@ -1,0 +1,32 @@
+﻿{
+  "Id": "eaa661a1-c978-45d2-aad3-79a4ff640f5d",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Cyclone_Whirlwind",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"27e3b84c-f3e6-470e-8f83-4ec11a844ca7\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "60",
+      "IsSomatic": "false",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Cyclone_Whirlwind",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Un brin de paille.",
+        "HtmlContent": "Un tourbillon hurle jusqu’à un point au sol que le personnage précise. Le tourbillon est un cylindre de 3 mètres de rayon et de 9 mètres de haut centré sur ce point. Pendant un [tour](/regles/combat/deroulement/tour) subséquent, il peut utiliser une [action](/regles/combat/deroulement/tour) afin de déplacer le tourbillon d’au plus 9 mètres dans n’importe quelle direction le long du sol. Le tourbillon aspire tout objet de [taille](/regles/especes/taille) moyenne ou inférieure qui n’est fixé à rien et qui n’est pas porté ni tenu par quiconque.\n\nUne créature doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties) la première fois pendant un [tour](/regles/combat/deroulement/tour) qu’elle entre dans le tourbillon ou que le tourbillon entre dans son espace, y compris lorsque le tourbillon apparaît. Une créature reçoit [6d12](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) en cas d’échec, ou la moitié des points de dégâts en cas de réussite. Également, une créature de [taille](/regles/especes/taille) grande ou inférieure qui échoue le jet doit réussir un jet de sauvegarde d’[Athlétisme](/regles/competences/athletisme) ou être [restreinte](/regles/combat/conditions/restreint) dans le tourbillon jusqu’à la fin du pouvoir.\n\nLorsqu’une créature débute son tour restreinte par le tourbillon, elle est tirée de 1,5 mètres plus haut à l’intérieur, à moins qu’elle ne soit déjà au sommet. Une créature restreinte se déplace avec le tourbillon et [chute](/regles/aventure/environnement/chute) lorsque le pouvoir prend fin, à moins qu’elle dispose d’un moyen de se maintenir en l’air. Si une créature restreinte réussit à [s’échapper](/regles/combat/activites/echapper) du tourbillon, elle n’est plus restreinte et est projetée à 3d6&nbsp;×&nbsp;3 mètres de celui-ci dans une direction aléatoire."
+      }
+    }
+  }
+}

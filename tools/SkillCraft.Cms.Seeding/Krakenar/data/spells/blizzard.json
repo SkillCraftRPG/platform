@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "blizzard",
-        "MetaDescription": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Blizzard, un pouvoir qui déchaîne une pluie verglaçante, fait chuter les ennemis et invoque une grêle infligeant des dégâts de froid.",
+        "Summary": "Crée une pluie verglaçante qui renverse et une grêle qui blesse de froid.",
+        "HtmlContent": "Blizzard enveloppe une vaste zone de pluie verglaçante qui obscurcit la vue, éteint les flammes, ralentit et renverse les créatures tout en perturbant leur concentration. À un niveau supérieur, il déchaîne une grêle meurtrière de glace."
       }
     }
   }

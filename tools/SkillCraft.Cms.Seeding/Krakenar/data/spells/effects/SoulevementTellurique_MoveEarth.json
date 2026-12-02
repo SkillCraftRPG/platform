@@ -1,0 +1,33 @@
+﻿{
+  "Id": "842a6016-200c-403c-8f72-eb43295f8e2d",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SoulevementTellurique_MoveEarth",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "CastingTime": "[\"2\"]",
+      "Level": "0",
+      "Duration": "2",
+      "DurationUnit": "[\"Hour\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true",
+      "Spell": "[\"4da0f8ad-b71d-4316-968e-4dc7c1ba982f\"]"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SoulevementTellurique_MoveEarth",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage désigne une zone de terrain d’au plus 9 mètres de côté dans la portée. Pendant la durée, il peut remodeler la terre, le sable ou l’argile de la zone de la manière qu’il choisit. Il peut élever ou abaisser l’altitude de la zone, creuser ou combler une tranchée, ériger ou aplanir un mur, ou former un pilier. L’ampleur de tout changement de ce type ne peut dépasser la moitié de la plus grande dimension de la zone. Ainsi, s’il affecte un carré de 9 mètres de côté, il peut créer un pilier d’au plus 4,5 mètres de haut, élever ou abaisser l’altitude du carré d’au plus 6 mètres, creuser une tranchée d’au plus 6 mètres de profondeur, et ainsi de suite.\n\nCes changements exigent 10 minutes pour s’achever. Parce que la transformation du terrain se produit lentement, les créatures dans la zone ne peuvent généralement pas être piégées ni blessées par le mouvement du sol. À la fin de chaque période de 10 minutes qu’il passe à se concentrer sur le pouvoir, il peut choisir une nouvelle zone de terrain à affecter.\n\nCe pouvoir ne peut manipuler la pierre naturelle ni les constructions de pierre. Les rochers et les structures se déplacent pour s’adapter au nouveau terrain. Si la façon dont il façonne le terrain rendrait une structure instable, celle-ci pourrait s’effondrer. De même, ce pouvoir n’affecte pas directement la croissance des plantes. La terre déplacée emporte avec elle toute végétation.",
+        "Focus": "Une lame de fer.",
+        "Material": "Un petit sac contenant un mélange d’argile, de terreau et de sable."
+      }
+    }
+  }
+}

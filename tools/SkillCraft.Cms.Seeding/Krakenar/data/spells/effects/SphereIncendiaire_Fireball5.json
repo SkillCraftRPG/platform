@@ -1,0 +1,31 @@
+﻿{
+  "Id": "382b3560-b5df-47de-a08b-7221457bc402",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "SphereIncendiaire_Fireball5",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"33e2e6aa-f58c-4adf-aa1a-392415f90dd0\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "30",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "SphereIncendiaire_Fireball5",
+      "DisplayName": "Explosion",
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau précédent (_Explosion_), mais les [points de dégâts](/regles/combat/degats) de [feu](/regles/combat/degats/types) infligés augmentent à [12d6](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance).",
+        "Material": "Une minuscule boule de guano de chauve-souris et de soufre."
+      }
+    }
+  }
+}

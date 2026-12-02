@@ -1,0 +1,30 @@
+﻿{
+  "Id": "9ca4bcfb-5219-4d9e-8a40-30c0dd6d90ae",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Masque_DisguiseSelf",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"766913c2-2b6e-432d-ab25-a4001e45cc88\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Hour\"]",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Masque_DisguiseSelf",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le personnage modifie son apparence, y compris ses [vêtements](/regles/equipement/general/vetements), son [armure](/regles/equipement/armures), ses [armes](/regles/equipement/armes) et les autres [biens](/regles/equipement) qu’il porte sur lui, jusqu’à la fin du pouvoir, ou jusqu’à ce qu’il utilise une [action](/regles/combat/deroulement/tour) afin de le dissiper. Il peut sembler 30 centimètres plus petit ou plus grand, et paraître mince, gros ou entre les deux. Il ne peut changer son type de corps : la forme adoptée doit conserver la même disposition générale des membres. Pour le reste, il décide de l’étendue de l’illusion.\n\nLes changements produits par ce pouvoir ne résistent pas à un examen physique. Par exemple, s’il ajoute un chapeau à sa tenue, les objets traversent le chapeau, et quiconque le touche ne sent rien, ou sent sa tête et ses cheveux. S’il paraît plus mince qu’il ne l’est, la main de quelqu’un qui tend le bras pour le toucher le heurte alors qu’elle semble encore en plein air. Afin de discerner qu’il est déguisé, une créature peut utiliser une action pour examiner son apparence par un [test](/regles/competences/tests) d’[Investigation](/regles/competences/investigation)."
+      }
+    }
+  }
+}

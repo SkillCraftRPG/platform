@@ -1,0 +1,31 @@
+﻿{
+  "Id": "d5055bef-cc86-4ea4-a0d1-69efb76d787c",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Imagerie_MirrorImage",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"0dd1fa84-c73d-4a39-ad73-c2b9161c064c\"]",
+      "Level": "1",
+      "CastingTime": "[\"2\"]",
+      "Duration": "1",
+      "DurationUnit": "[\"Minute\"]",
+      "Range": "0",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Imagerie_MirrorImage",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Trois doubles illusoires du personnage apparaissent dans son espace. Jusqu’à la fin du pouvoir, les doubles [se déplacent](/regles/combat/activites/deplacement) avec lui et imitent ses [actions](/regles/combat/activites), changeant de position de sorte qu’il est impossible de savoir quelle image est réelle. Il peut utiliser une [action](/regles/combat/deroulement/tour) afin de dissiper les doubles illusoires.\n\nChaque fois qu’une créature le cible avec une [attaque](/regles/combat/attaque) pendant la durée du pouvoir, il lance 1d20 afin de déterminer si l’attaque vise plutôt l’un de ses doubles. S’il dispose de trois doubles, il doit obtenir 6 ou plus pour que l’attaque change de cible et vise un double. Avec deux doubles, il doit obtenir 8 ou plus. Avec un seul double, il doit obtenir 11 ou plus.\n\nL’[Esquive](/regles/statistiques/esquive) d’un double est égale à celle du personnage, mais elle ne bénéficie d’aucun bonus, par exemple de la [Défense](/regles/equipement/defense) conférée par son [équipement](/regles/equipement). Si une attaque touche un double, celui-ci est détruit. Un double ne peut être détruit que par une attaque qui le touche. Il ignore tous les autres [dégâts](/regles/combat/degats) et effets. Le pouvoir prend fin lorsque les trois doubles sont détruits.\n\nUne créature n’est pas affectée par ce pouvoir si elle ne peut pas [voir](/regles/aventure/environnement/vision), si elle s’appuie sur d’autres sens que la vue, comme la [vision aveugle](/regles/aventure/environnement/vision), ou si elle peut percevoir les illusions comme fausses, comme avec la [vision absolue](/regles/aventure/environnement/vision).",
+        "Material": "Un morceau de toison."
+      }
+    }
+  }
+}

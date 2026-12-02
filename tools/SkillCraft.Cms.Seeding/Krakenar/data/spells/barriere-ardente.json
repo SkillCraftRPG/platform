@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "barriere-ardente",
-        "MetaDescription": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Barrière ardente : élevez un mur de feu pour contrôler le terrain ou enveloppez-vous d’un bouclier protecteur qui riposte aux attaques de mêlée.",
+        "Summary": "Érige un mur de feu ou protège-toi d’un bouclier qui riposte aux attaques.",
+        "HtmlContent": "Barrière ardente permet de contrôler le champ de bataille avec un mur de feu qui blesse les créatures trop proches. Vous pouvez aussi vous entourer d’un bouclier de flammes qui résiste au feu ou au froid et brûle les assaillants au contact."
       }
     }
   }

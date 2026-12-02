@@ -1,0 +1,31 @@
+﻿{
+  "Id": "d98c520b-0164-4ca8-8ec6-878a0f79f47c",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Cryosphere_WallOfIce7",
+    "DisplayName": "Mur de glace",
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"700c0e53-73da-45fa-ab62-d771938b5135\"]",
+      "Level": "2",
+      "CastingTime": "[\"2\"]",
+      "Duration": "10",
+      "DurationUnit": "[\"Minute\"]",
+      "IsConcentration": "true",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Cryosphere_WallOfIce7",
+      "DisplayName": "Mur de glace",
+      "Description": null,
+      "FieldValues": {
+        "HtmlContent": "Le pouvoir produit le même effet que le niveau 5, mais les [points de dégâts](/regles/combat/degats) de [froid](/regles/combat/degats/types) infligés augmentent à [7d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) lorsque le mur apparaît, et [3d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) lorsqu’une créature traverse la nappe d’air glacial."
+      }
+    }
+  }
+}

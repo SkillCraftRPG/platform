@@ -1,0 +1,31 @@
+﻿{
+  "Id": "819fab9a-1f2e-40c0-a7c7-bd63eb1e791b",
+  "Invariant": {
+    "IsPublished": true,
+    "UniqueName": "Marees_TidalWave",
+    "DisplayName": null,
+    "Description": null,
+    "FieldValues": {
+      "Spell": "[\"960a5e47-3c76-42f5-b787-6186ed3b6afd\"]",
+      "Level": "0",
+      "CastingTime": "[\"2\"]",
+      "Duration": "0",
+      "DurationUnit": "[\"Round\"]",
+      "Range": "24",
+      "IsSomatic": "true",
+      "IsVerbal": "true"
+    }
+  },
+  "Locales": {
+    "fr": {
+      "IsPublished": true,
+      "UniqueName": "Marees_TidalWave",
+      "DisplayName": null,
+      "Description": null,
+      "FieldValues": {
+        "Material": "Une goutte d’eau.",
+        "HtmlContent": "Le personnage conjure une vague d’eau qui s’abat sur une zone dans la portée. La zone peut mesurer jusqu’à 9 mètres de long, 3 mètres de large et 3 mètres de haut. Chaque créature dans cette zone doit effectuer un [jet de sauvegarde](/regles/competences/tests/sauvegarde) d’[Acrobaties](/regles/competences/acrobaties). En cas d’échec, une créature reçoit [3d12](/regles/combat/degats/jet)&nbsp;+&nbsp;moitié de la [Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) [contondants](/regles/combat/degats/types) et est [renversée](/regles/combat/conditions/renverse). En cas de réussite, elle ne reçoit que la moitié des points de dégâts et n’est pas renversée. L’eau s’étale ensuite sur le sol dans toutes les directions, éteignant les flammes non protégées dans la zone qu’elle couvre et situées à 9 mètres ou moins de cette zone."
+      }
+    }
+  }
+}

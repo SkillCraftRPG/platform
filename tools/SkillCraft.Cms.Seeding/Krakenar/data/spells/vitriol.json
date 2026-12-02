@@ -18,9 +18,9 @@
       "Description": null,
       "FieldValues": {
         "Slug": "vitriol",
-        "MetaDescription": "\uD83D\uDEA7",
-        "Summary": "\uD83D\uDEA7",
-        "HtmlContent": "\uD83D\uDEA7"
+        "MetaDescription": "Découvrez Vitriol, un pouvoir qui lance des flèches d’acide et déchaîne des explosions corrosives, infligeant des dégâts immédiats et persistants.",
+        "Summary": "Lance des flèches d’acide et crée des explosions aux dégâts persistants.",
+        "HtmlContent": "Vitriol permet de frapper une cible avec une flèche d’acide qui continue de la brûler, ou de projeter une sphère corrosive qui explose sur une large zone. Aux niveaux supérieurs, ces attaques infligent davantage de dégâts immédiats et différés."
       }
     }
   }
