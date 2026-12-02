@@ -10,6 +10,125 @@
     }
   },
   {
+    "Id": "a1ee28e4-9b60-49db-8934-df68730dafa4",
+    "UniqueName": "AstrologicalSigns",
+    "DisplayName": null,
+    "Description": null,
+    "Select": {
+      "IsMultiple": true,
+      "Options": [
+        {
+          "Text": "Aigle",
+          "Value": "Eagle"
+        },
+        {
+          "Text": "Amphore",
+          "Value": "Amphora"
+        },
+        {
+          "Text": "Arbre",
+          "Value": "Tree"
+        },
+        {
+          "Text": "Archer",
+          "Value": "Archer"
+        },
+        {
+          "Text": "Balance",
+          "Value": "Scales"
+        },
+        {
+          "Text": "Berceau",
+          "Value": "Cradle"
+        },
+        {
+          "Text": "Caducée",
+          "Value": "Caduceus"
+        },
+        {
+          "Text": "Capricorne",
+          "Value": "Capricorn"
+        },
+        {
+          "Text": "Chariot",
+          "Value": "Chariot"
+        },
+        {
+          "Text": "Coq",
+          "Value": "Rooster"
+        },
+        {
+          "Text": "Coquillage",
+          "Value": "Seashell"
+        },
+        {
+          "Text": "Crabe",
+          "Value": "Crab"
+        },
+        {
+          "Text": "Destrier",
+          "Value": "Warhorse"
+        },
+        {
+          "Text": "Échelle",
+          "Value": "Ladder"
+        },
+        {
+          "Text": "Horloge",
+          "Value": "Clock"
+        },
+        {
+          "Text": "Lion",
+          "Value": "Lion"
+        },
+        {
+          "Text": "Lotus",
+          "Value": "Lotus"
+        },
+        {
+          "Text": "Lune",
+          "Value": "Moon"
+        },
+        {
+          "Text": "Lyre",
+          "Value": "Lyre"
+        },
+        {
+          "Text": "Pieuvre",
+          "Value": "Octopus"
+        },
+        {
+          "Text": "Poisson",
+          "Value": "Fish"
+        },
+        {
+          "Text": "Sablier",
+          "Value": "Hourglass"
+        },
+        {
+          "Text": "Sabre",
+          "Value": "Saber"
+        },
+        {
+          "Text": "Scorpion",
+          "Value": "Scorpion"
+        },
+        {
+          "Text": "Serpe",
+          "Value": "Sickle"
+        },
+        {
+          "Text": "Tortue",
+          "Value": "Turtle"
+        },
+        {
+          "Text": "Vipère",
+          "Value": "Viper"
+        }
+      ]
+    }
+  },
+  {
     "Id": "e430b460-475f-40b0-8b93-e7a32f031582",
     "UniqueName": "Attribute",
     "DisplayName": null,
@@ -80,6 +199,10 @@
         {
           "Text": "8 heures",
           "Value": "8h"
+        },
+        {
+          "Text": "12 heures",
+          "Value": "12h"
         },
         {
           "Text": "24 heures",

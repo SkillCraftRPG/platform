@@ -306,7 +306,7 @@ internal class PublishSpeciesCommandHandler : ICommandHandler<PublishSpeciesComm
       }
       else
       {
-        failures.Add(new ValidationFailure(nameof(AttributeDefinition.Category), $"'{{PropertyName}}' must be parseable as a {nameof(SizeCategory)}.", sizeCategoryValue)
+        failures.Add(new ValidationFailure(nameof(SpeciesDefinition.SizeCategory), $"'{{PropertyName}}' must be parseable as a {nameof(SizeCategory)}.", sizeCategoryValue)
         {
           ErrorCode = ErrorCodes.InvalidEnumValue
         });
@@ -340,11 +340,11 @@ internal class PublishSpeciesCommandHandler : ICommandHandler<PublishSpeciesComm
               ErrorCode = ErrorCodes.InvalidFormat
             });
           }
-          else if (!Enum.TryParse(parts.First(), ignoreCase: true, out SpeedKind kind) && !isHover)
+          else if ((!Enum.TryParse(parts.First(), ignoreCase: true, out SpeedKind kind) || !Enum.IsDefined(kind)) && !isHover)
           {
             failures.Add(new ValidationFailure(nameof(SpeciesDefinition.Speeds), $"'{{PropertyName}}' pair keys must be parseable as a {nameof(SpeedKind)}.", raw)
             {
-              ErrorCode = ErrorCodes.InvalidFormat
+              ErrorCode = ErrorCodes.InvalidEnumValue
             });
           }
           else if (!int.TryParse(parts.Last(), out int speed) || speed <= 0)
