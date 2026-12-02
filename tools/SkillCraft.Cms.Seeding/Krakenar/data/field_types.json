@@ -404,17 +404,6 @@
     }
   },
   {
-    "Id": "b2123086-0af6-4d12-bc3f-df5d5955c3e8",
-    "UniqueName": "Progress",
-    "DisplayName": null,
-    "Description": null,
-    "String": {
-      "MinimumLength": null,
-      "MaximumLength": 100,
-      "Pattern": null
-    }
-  },
-  {
     "Id": "01b8fa37-c0bd-47a5-a5e2-1f84bde43ece",
     "UniqueName": "QuestGroup",
     "DisplayName": null,

@@ -1,5 +1,4 @@
 ﻿using Logitar.CQRS;
-using SkillCraft.Cms.Core.Progress;
 using SkillCraft.Cms.Export.Tasks;
 using SkillCraft.Cms.Infrastructure.Contents;
 
@@ -55,7 +54,6 @@ internal class ExportWorker : BackgroundService
       await ExecuteAsync(new ExportContentsTask(SpellCategoryDefinition.ContentTypeId, "output/data/spells/categories"), cancellationToken);
       await ExecuteAsync(new ExportContentsTask(SpellDefinition.ContentTypeId, "output/data/spells"), cancellationToken);
       await ExecuteAsync(new ExportContentsTask(SpellEffectDefinition.ContentTypeId, "output/data/spells/effects"), cancellationToken);
-      await ExecuteAsync(new ExportContentsTask(ProgressDefinition.ContentTypeId, "output/data/progress"), cancellationToken);
       await ExecuteAsync(new ExportContentsTask(QuestLogDefinition.ContentTypeId, "output/data/quests/logs"), cancellationToken);
       await ExecuteAsync(new ExportContentsTask(QuestGroupDefinition.ContentTypeId, "output/data/quests/groups"), cancellationToken);
       await ExecuteAsync(new ExportContentsTask(QuestDefinition.ContentTypeId, "output/data/quests"), cancellationToken);
