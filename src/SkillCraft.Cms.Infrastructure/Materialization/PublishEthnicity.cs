@@ -274,11 +274,11 @@ internal class PublishEthnicityCommandHandler : ICommandHandler<PublishEthnicity
               ErrorCode = ErrorCodes.InvalidFormat
             });
           }
-          else if (!Enum.TryParse(parts.First(), ignoreCase: true, out SpeedKind kind) && !isHover)
+          else if ((!Enum.TryParse(parts.First(), ignoreCase: true, out SpeedKind kind) || !Enum.IsDefined(kind)) && !isHover)
           {
             failures.Add(new ValidationFailure(nameof(EthnicityDefinition.Speeds), $"'{{PropertyName}}' pair keys must be parseable as a {nameof(SpeedKind)}.", raw)
             {
-              ErrorCode = ErrorCodes.InvalidFormat
+              ErrorCode = ErrorCodes.InvalidEnumValue
             });
           }
           else if (!int.TryParse(parts.Last(), out int speed) || speed <= 0)

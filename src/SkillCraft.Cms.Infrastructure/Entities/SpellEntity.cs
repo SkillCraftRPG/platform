@@ -26,6 +26,8 @@ internal class SpellEntity : AggregateEntity
   public string? Summary { get; set; }
   public string? HtmlContent { get; set; }
 
+  public string? AstrologicalSigns { get; set; }
+
   public List<SpellCategoryAssociationEntity> Categories { get; private set; } = [];
   public List<SpellEffectEntity> Effects { get; private set; } = [];
 

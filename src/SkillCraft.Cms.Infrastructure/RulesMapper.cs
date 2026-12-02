@@ -12,6 +12,7 @@ using SkillCraft.Cms.Core.Lineages.Models;
 using SkillCraft.Cms.Core.Scripts.Models;
 using SkillCraft.Cms.Core.Skills.Models;
 using SkillCraft.Cms.Core.Specializations.Models;
+using SkillCraft.Cms.Core.Spells;
 using SkillCraft.Cms.Core.Spells.Models;
 using SkillCraft.Cms.Core.Statistics.Models;
 using SkillCraft.Cms.Core.Talents.Models;
@@ -433,6 +434,11 @@ internal class RulesMapper
       Summary = source.Summary,
       HtmlContent = source.HtmlContent
     };
+
+    if (source.AstrologicalSigns is not null)
+    {
+      destination.AstrologicalSigns.AddRange(source.AstrologicalSigns.Split('|').Select(Enum.Parse<AstrologicalSign>));
+    }
 
     foreach (SpellCategoryAssociationEntity association in source.Categories)
     {

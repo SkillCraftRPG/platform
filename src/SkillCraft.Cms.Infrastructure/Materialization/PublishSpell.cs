@@ -5,6 +5,7 @@ using Krakenar.Core.Contents.Events;
 using Logitar.CQRS;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
+using SkillCraft.Cms.Core.Spells;
 using SkillCraft.Cms.Infrastructure.Contents;
 using SkillCraft.Cms.Infrastructure.Entities;
 
@@ -50,6 +51,8 @@ internal class PublishSpellCommandHandler : ICommandHandler<PublishSpellCommand,
     spell.MetaDescription = locale.TryGetString(SpellDefinition.MetaDescription);
     spell.Summary = locale.TryGetString(SpellDefinition.Summary);
     spell.HtmlContent = locale.TryGetString(SpellDefinition.HtmlContent);
+
+    SetAstrologicalSigns(spell, invariant, failures);
 
     spell.Publish(@event);
 
@@ -98,5 +101,26 @@ internal class PublishSpellCommandHandler : ICommandHandler<PublishSpellCommand,
         });
       }
     }
+  }
+
+  private static void SetAstrologicalSigns(SpellEntity spell, ContentLocale invariant, List<ValidationFailure> failures)
+  {
+    HashSet<AstrologicalSign> astrologicalSigns = new(capacity: 27);
+    IReadOnlyCollection<string> values = invariant.GetSelect(SpellDefinition.AstrologicalSigns);
+    foreach (string value in values)
+    {
+      if (Enum.TryParse(value, ignoreCase: true, out AstrologicalSign astrologicalSign) && Enum.IsDefined(astrologicalSign))
+      {
+        astrologicalSigns.Add(astrologicalSign);
+      }
+      else
+      {
+        failures.Add(new ValidationFailure(nameof(SpellDefinition.AstrologicalSigns), $"'{{PropertyName}}' must be parseable as an {nameof(AstrologicalSign)}.", value)
+        {
+          ErrorCode = ErrorCodes.InvalidEnumValue
+        });
+      }
+    }
+    spell.AstrologicalSigns = astrologicalSigns.Count == 0 ? null : string.Join('|', astrologicalSigns.OrderBy(sign => sign));
   }
 }

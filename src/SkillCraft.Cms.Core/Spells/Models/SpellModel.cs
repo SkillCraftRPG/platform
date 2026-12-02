@@ -13,6 +13,8 @@ public class SpellModel : Aggregate
   public string? Summary { get; set; }
   public string? HtmlContent { get; set; }
 
+  public List<AstrologicalSign> AstrologicalSigns { get; set; } = [];
+
   public List<SpellAbilityModel> Abilities { get; set; } = [];
   public List<SpellCategoryModel> Categories { get; set; } = [];
 

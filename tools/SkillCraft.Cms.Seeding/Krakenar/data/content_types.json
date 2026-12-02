@@ -802,6 +802,18 @@
         "Placeholder": "Sélectionnez une ou plusieurs catégories"
       },
       {
+        "Id": "c5b1b322-7b42-43a6-912c-e4717c97d1d8",
+        "FieldType": "AstrologicalSigns",
+        "IsInvariant": true,
+        "IsRequired": false,
+        "IsIndexed": false,
+        "IsUnique": false,
+        "UniqueName": "AstrologicalSigns",
+        "DisplayName": "Signes astrologiques",
+        "Description": null,
+        "Placeholder": "Sélectionnez un ou plusieurs signes astrologiques"
+      },
+      {
         "Id": "9ed1e05f-62af-48d8-a87e-7e734cddf6a4",
         "FieldType": "Slug",
         "IsInvariant": false,

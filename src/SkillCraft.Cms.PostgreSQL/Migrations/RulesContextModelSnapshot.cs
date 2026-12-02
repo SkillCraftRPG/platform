@@ -2483,6 +2483,9 @@ namespace SkillCraft.Cms.PostgreSQL.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("SpellId"));
 
+                    b.Property<string>("AstrologicalSigns")
+                        .HasColumnType("text");
+
                     b.Property<string>("CreatedBy")
                         .HasMaxLength(255)
                         .HasColumnType("character varying(255)");
