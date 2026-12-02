@@ -2,7 +2,6 @@
 using Krakenar.Contracts.Users;
 using Krakenar.Core;
 using Logitar.CQRS;
-using SkillCraft.Cms.Core.Progress;
 using SkillCraft.Cms.Infrastructure.Contents;
 using SkillCraft.Cms.Seeding.Krakenar.Tasks;
 using SkillCraft.Cms.Seeding.Settings;
@@ -77,7 +76,6 @@ internal class SeedingWorker : BackgroundService
       await ExecuteAsync(new SeedContentsTask(SpellCategoryDefinition.ContentTypeId, defaults.Locale, "Krakenar/data/spells/categories"), cancellationToken);
       await ExecuteAsync(new SeedContentsTask(SpellDefinition.ContentTypeId, defaults.Locale, "Krakenar/data/spells"), cancellationToken);
       await ExecuteAsync(new SeedContentsTask(SpellEffectDefinition.ContentTypeId, defaults.Locale, "Krakenar/data/spells/effects"), cancellationToken);
-      await ExecuteAsync(new SeedContentsTask(ProgressDefinition.ContentTypeId, defaults.Locale, "Krakenar/data/progress"), cancellationToken);
       await ExecuteAsync(new SeedContentsTask(QuestLogDefinition.ContentTypeId, defaults.Locale, "Krakenar/data/quests/logs"), cancellationToken);
       await ExecuteAsync(new SeedContentsTask(QuestGroupDefinition.ContentTypeId, defaults.Locale, "Krakenar/data/quests/groups"), cancellationToken);
       await ExecuteAsync(new SeedContentsTask(QuestDefinition.ContentTypeId, defaults.Locale, "Krakenar/data/quests"), cancellationToken);
