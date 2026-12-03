@@ -7,7 +7,8 @@
     "Description": null,
     "FieldValues": {
       "Tier": "1",
-      "Categories": "[\"b9399240-ec40-47c9-b709-8f515f7984e6\"]"
+      "Categories": "[\"b9399240-ec40-47c9-b709-8f515f7984e6\"]",
+      "AstrologicalSigns": "[\"Crab\"]"
     }
   },
   "Locales": {

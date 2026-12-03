@@ -7,7 +7,8 @@
     "Description": null,
     "FieldValues": {
       "Tier": "2",
-      "Categories": "[\"69ac2700-0c05-4b85-81d5-8077ca6de3bc\",\"865faf0f-b4f3-4cff-9783-10218bcaba3f\"]"
+      "Categories": "[\"69ac2700-0c05-4b85-81d5-8077ca6de3bc\",\"865faf0f-b4f3-4cff-9783-10218bcaba3f\"]",
+      "AstrologicalSigns": "[\"Eagle\",\"Moon\"]"
     }
   },
   "Locales": {
