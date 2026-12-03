@@ -3,7 +3,7 @@
   "Invariant": {
     "IsPublished": true,
     "UniqueName": "Masque_IllusoryScript",
-    "DisplayName": null,
+    "DisplayName": "Écriture illusoire",
     "Description": null,
     "FieldValues": {
       "Spell": "[\"766913c2-2b6e-432d-ab25-a4001e45cc88\"]",
@@ -20,7 +20,7 @@
     "fr": {
       "IsPublished": true,
       "UniqueName": "Masque_IllusoryScript",
-      "DisplayName": null,
+      "DisplayName": "Écriture illusoire",
       "Description": null,
       "FieldValues": {
         "Material": "Une encre à base de plomb d’une valeur d’au moins 10 deniers.",
