@@ -23,7 +23,7 @@
       "DisplayName": null,
       "Description": null,
       "FieldValues": {
-        "HtmlContent": "Le personnage désigne une créature qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. La cible est [restreinte](/regles/combat/conditions/restreint) et se met à danser sur place de façon comique : elle traîne les pieds, tape du pied et cabriole pendant la durée. Les créatures qui ne peuvent être [charmées](/regles/combat/conditions/charme) sont immunisées à ce pouvoir. Une fois par [tour](/regles/combat/deroulement/tour), par une [action](/regles/combat/deroulement/tour), la cible peut tenter un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Discipline](/regles/competences/discipline). En cas de réussite, elle reprend contrôle de son corps et le pouvoir prend fin."
+        "HtmlContent": "Le personnage désigne une créature qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. La cible est [restreinte](/regles/combat/conditions/restreint) et se met à danser sur place de façon comique : elle traîne les pieds, tape du pied et cabriole pendant la durée. Les créatures qui ne peuvent être [charmées](/regles/combat/conditions/charme) sont immunisées à ce pouvoir. Une fois par [tour](/regles/combat/deroulement/tour), par une [action](/regles/combat/deroulement/tour), la cible peut tenter un [jet de sauvegarde](/regles/competences/tests/sauvegarde) de [Discipline](/regles/competences/discipline). En cas de réussite, elle reprend le contrôle de son corps et le pouvoir prend fin."
       }
     }
   }

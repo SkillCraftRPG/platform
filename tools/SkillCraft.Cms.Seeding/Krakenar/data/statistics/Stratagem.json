@@ -18,7 +18,7 @@
       "FieldValues": {
         "Slug": "stratageme",
         "Summary": "Mesure la ruse et la stratégie, ajoutant des dégâts intellectuels.",
-        "HtmlContent": "Le **Stratagème** représente l’impact des attaques physiques astucieuses du personnage.\n\nElle est ajoutée aux [points de dégâts](/regles/combat/degats) infligés lorsqu’une de ces attaques est réussie.\n\nL’équation suivante calcule le Stratagème d’une créature :\n\n<code>Stratagème = 5 + (Intellect × 2)</code>",
+        "HtmlContent": "Le **Stratagème** représente l’impact des attaques physiques astucieuses du personnage.\n\nIl est ajouté aux [points de dégâts](/regles/combat/degats) infligés lorsqu’une de ces attaques est réussie.\n\nL’équation suivante calcule le Stratagème d’une créature :\n\n<code>Stratagème = 5 + (Intellect × 2)</code>",
         "MetaDescription": "Découvrez le Stratagème, la statistique qui mesure la ruse et l’ingéniosité, ajoutant des dégâts aux attaques basées sur l’intellect et la stratégie."
       }
     }

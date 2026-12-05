@@ -18,7 +18,7 @@
       "FieldValues": {
         "Slug": "occultisme",
         "Summary": "Permet d’analyser, canaliser et optimiser les forces surnaturelles.",
-        "HtmlContent": "La compétence **Occultisme** permet au personnage de :\n\n- activer ou de manipuler un objet magique\n- [canaliser](/regles/combat/activites/canaliser) un [Pouvoir](/regles/magie/pouvoirs) ou utiliser une capacité surnaturelle\n- faire des liens entre des effets magiques connus\n- identifier la nature surnaturelle d’un effet\n- s’adapter à un artefact",
+        "HtmlContent": "La compétence **Occultisme** permet au personnage de :\n\n- activer ou manipuler un objet magique\n- [canaliser](/regles/combat/activites/canaliser) un [Pouvoir](/regles/magie/pouvoirs) ou utiliser une capacité surnaturelle\n- faire des liens entre des effets magiques connus\n- identifier la nature surnaturelle d’un effet\n- s’adapter à un artefact",
         "MetaDescription": "Découvrez la compétence Occultisme, essentielle pour comprendre, canaliser et maîtriser les phénomènes et pouvoirs surnaturels du monde magique."
       }
     }

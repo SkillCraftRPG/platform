@@ -23,7 +23,7 @@
       "DisplayName": null,
       "Description": null,
       "FieldValues": {
-        "HtmlContent": "Une barrière invisible de force magique apparaît et protège le personnage, ou une créature consentante qu’il touche, contre une [attaque](/regles/combat/attaque) ou le pouvoir [Missiles magiques](/regles/magie/pouvoirs/missiles-magiques). Jusqu’au début du prochain [tour](/regles/combat/deroulement/tour) du personnage, la cible se voit conférer un bonus (+5) l’[Esquive](/regles/statistiques/esquive), y compris contre l’attaque déclencheuse, et elle ne reçoit aucun [dégât](/regles/combat/degats) des missiles magiques."
+        "HtmlContent": "Une barrière invisible de force magique apparaît et protège le personnage, ou une créature consentante qu’il touche, contre une [attaque](/regles/combat/attaque) ou le pouvoir [Missiles magiques](/regles/magie/pouvoirs/missiles-magiques). Jusqu’au début du prochain [tour](/regles/combat/deroulement/tour) du personnage, la cible se voit conférer un bonus (+5) à l’[Esquive](/regles/statistiques/esquive), y compris contre l’attaque déclencheuse, et elle ne reçoit aucun [dégât](/regles/combat/degats) des missiles magiques."
       }
     }
   }
