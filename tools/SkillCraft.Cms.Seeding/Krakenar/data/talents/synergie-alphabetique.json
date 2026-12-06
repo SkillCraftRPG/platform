@@ -21,7 +21,7 @@
       "FieldValues": {
         "Slug": "synergie-alphabetique",
         "Summary": "Apprend une langue et facilite celles partageant le même alphabet.",
-        "HtmlContent": "Le personnage apprend une [langue](/regles/langues) de son choix.\n\nÉgalement, lorsqu’il acquiert le talent [Langue supplémentaire](/regles/talents/langue-supplementaire), si la langue qu’il désire apprendre partage son alphabet avec celui d’une langue qu’il connait déjà, alors il peut acquérir le talent à [rabais](/regles/talents/points).\n\nCette capacité ne s’applique pas aux langues anciennes, et le maître de jeu décide si elle s’applique aux langues exotiques en fonction de l’historique du personnage et de son contexte actuel.",
+        "HtmlContent": "Le personnage apprend une [langue](/regles/langues) de son choix.\n\nÉgalement, lorsqu’il acquiert le talent [Langue supplémentaire](/regles/talents/langue-supplementaire), si la langue qu’il désire apprendre partage son alphabet avec celui d’une langue qu’il connaît déjà, alors il peut acquérir le talent à [rabais](/regles/talents/points).\n\nCette capacité ne s’applique pas aux langues anciennes, et le maître de jeu décide si elle s’applique aux langues exotiques en fonction de l’historique du personnage et de son contexte actuel.",
         "MetaDescription": "Découvrez le talent Synergie alphabétique, facilitant l’apprentissage de nouvelles langues partageant le même alphabet et renforçant la linguistique."
       }
     }

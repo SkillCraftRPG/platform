@@ -24,7 +24,7 @@
       "DisplayName": "Garde élémentaire",
       "Description": null,
       "FieldValues": {
-        "HtmlContent": "Pendant la durée du pouvoir, le personnage est [résistant](/regles/combat/degats/efficacite) aux [dégâts des types](/regles/combat/degats/types) suivants : acide, feu, foudre, froid et tonnerre. Lorsqu’il devrait recevoir des dégâts d’un de ces types, il peut se conférer en [réaction](/regles/combat/deroulement/tour) l’[immunité](/regles/combat/degats/efficacite) contre ces dégât, puis le pouvoir prend fin."
+        "HtmlContent": "Pendant la durée du pouvoir, le personnage est [résistant](/regles/combat/degats/efficacite) aux [dégâts des types](/regles/combat/degats/types) suivants : acide, feu, foudre, froid et tonnerre. Lorsqu’il devrait recevoir des dégâts d’un de ces types, il peut se conférer en [réaction](/regles/combat/deroulement/tour) l’[immunité](/regles/combat/degats/efficacite) contre ces dégâts, puis le pouvoir prend fin."
       }
     }
   }

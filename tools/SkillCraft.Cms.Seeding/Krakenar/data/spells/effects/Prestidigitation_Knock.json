@@ -22,7 +22,7 @@
       "DisplayName": "Déblocage",
       "Description": null,
       "FieldValues": {
-        "HtmlContent": "Le personnage choisit un objet qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. L’objet peut être une porte, une boîte, un coffre, des menottes, un cadenas, ou un autre objet pourvu d’un moyen banal ou magique empêchant l’accès. Une cible maintenue fermée par une serrure banale, ou qui est coincée ou barrée, est déverrouillée, décoincée ou débarrée. Si l’objet comporte plusieurs serrures, une seule d’entre elles est déverrouillée. S’il choisit une cible maintenue fermée par [Interdiction (niveau 3)](/regles/magie/pouvoirs/interdiction), ce pouvoir est suspendu pendant 10 minutes, pendant lesquelles la cible peut être ouverte et fermée normalement. Lorsque le personnage canalise le pouvoir, un fort coup audible jusqu’à 100 mètres émane de l’objet cible."
+        "HtmlContent": "Le personnage choisit un objet qu’il peut [voir](/regles/aventure/environnement/vision) dans la portée. L’objet peut être une porte, une boîte, un coffre, des menottes, un cadenas, ou un autre objet pourvu d’un moyen banal ou magique empêchant l’accès. Une cible maintenue fermée par une serrure banale, ou qui est coincée ou barrée, est déverrouillée, décoincée ou débarrée. Si l’objet comporte plusieurs serrures, une seule d’entre elles est déverrouillée. S’il choisit une cible maintenue fermée par le [niveau 3](/regles/magie/pouvoirs/niveau) du pouvoir [Interdiction](/regles/magie/pouvoirs/interdiction), ce pouvoir est suspendu pendant 10 minutes, pendant lesquelles la cible peut être ouverte et fermée normalement. Lorsque le personnage canalise le pouvoir, un fort coup audible jusqu’à 100 mètres émane de l’objet cible."
       }
     }
   }

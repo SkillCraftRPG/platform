@@ -24,7 +24,7 @@
       "Description": null,
       "FieldValues": {
         "Material": "Un diamant d’une valeur d’au moins 50 deniers.",
-        "HtmlContent": "Le personnage choisit un des [types de dégâts](/regles/combat/degats/types) listés dans la table ci-dessus et crée une orbe de 10 centimètres de diamètre d’énergie. L’orbe prend la couleur de la gemme associée au type des dégâts. Le personnage lance ensuite l’orbe en direction d’une créature dans la portée. Si l’[attaque](/regles/magie/effets/attaque) réussit, la cible reçoit [4d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) du type sélectionné."
+        "HtmlContent": "Le personnage choisit un des [types de dégâts](/regles/combat/degats/types) listés dans la table ci-dessus et crée un orbe de 10 centimètres de diamètre d’énergie. L’orbe prend la couleur de la gemme associée au type des dégâts. Le personnage lance ensuite l’orbe en direction d’une créature dans la portée. Si l’[attaque](/regles/magie/effets/attaque) réussit, la cible reçoit [4d12](/regles/combat/degats/jet)&nbsp;+&nbsp;[Puissance](/regles/statistiques/puissance) [points de dégâts](/regles/combat/degats) du type sélectionné."
       }
     }
   }
